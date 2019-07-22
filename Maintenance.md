@@ -4,9 +4,9 @@ _(Backwards Compatible)_
 ## Base
 
 - [ ] Composer Concerto ([_Hyperledger_](https://github.com/hyperledger/composer-concerto))
- - [ ] Relase: Manual (Dan Selman)
+  - [ ] Relase: Manual (Dan Selman)
 - [ ] Composer Concerto Tools ([_Hyperledger_](https://github.com/hyperledger/composer-concerto-tools))
- - [ ] Relase: Manual (Dan Selman)
+  - [ ] Relase: Manual (Dan Selman)
 - [ ] [Markdown Editor](https://github.com/accordproject/markdown-editor)
   - [ ] Release notes
   - [ ] Release on GitHub
