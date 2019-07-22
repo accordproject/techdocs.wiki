@@ -1,3 +1,7 @@
+![Accord Project Dependency Diagram](https://github.com/accordproject/techdocs/blob/master/assets/APFlow.png)
+
+***
+
 # Patch Release 
 _(Backwards Compatible)_
 
