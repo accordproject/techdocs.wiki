@@ -102,6 +102,6 @@ _(Non-Backward Compatible)_
 - [ ] Corda App
   - [ ] Upgrade Cicero in `package.json`
   - [ ] Upgrade Cicero UI in `package.json`
-- [ ] [Hyperledger](https://github.com/hyperledger)
+- [ ] [Hyperledger](https://github.com/clauseHQ/fabric-samples)
   - [ ] Upgrade Cicero in `package.json`
   ???
