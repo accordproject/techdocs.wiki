@@ -21,8 +21,21 @@ _(Backwards Compatible)_
   - [ ] Release notes
   - [ ] Release on GitHub
 - [ ] [Cicero](https://github.com/accordproject/cicero)
+  - [ ] Test in [Cicero Template Library](https://github.com/accordproject/cicero-template-library)
   - [ ] Release notes
   - [ ] Release on GitHub
+
+## Content
+
+- [ ] [Models Library](https://github.com/accordproject/models) **if** Concerto is updated
+  - [ ] Upgrade Concerto in `package.json`
+  - [ ] Manual change to `package.json`
+  - [ ] Rebuild & republish
+- [ ] [Cicero Template Library](https://github.com/accordproject/cicero-template-library)
+  - [ ] Upgrade Cicero in `package.json`
+  - [ ] Upgrade all templates with new version
+  - [ ] Rebuild & republish
+  - [ ] Fix tests in Cicero post-release
 
 ## UI & Editors
 
