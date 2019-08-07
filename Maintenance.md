@@ -35,6 +35,7 @@ _(Backwards Compatible)_
   - [ ] Upgrade Cicero in `package.json`
   - [ ] Upgrade all templates with new version
   - [ ] Rebuild & republish
+  - [ ] Fix tests in Cicero post-release
 
 ## UI & Editors
 
