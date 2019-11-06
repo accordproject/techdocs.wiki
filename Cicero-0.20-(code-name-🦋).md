@@ -1,4 +1,4 @@
-## Cicero 0.20 (code name 🦋)
+## Installation
 
 1. Ergo `0.20.0` [Release Notes](https://github.com/accordproject/ergo/releases/tag/v0.20.0). To install the command line:
 ```
