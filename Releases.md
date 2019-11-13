@@ -1,8 +1,7 @@
 # Project Releases
 
-## npmJS:
-- Composer Concerto
-- Composer Concerto Tools
+## npm:
+- [Concerto](https://www.npmjs.com/package/@accordproject/concerto-cli)
 - [Ergo](https://www.npmjs.com/package/@accordproject/ergo-cli)
 - [Cicero](https://www.npmjs.com/package/@accordproject/cicero-cli)
 - [Cicero UI](https://www.npmjs.com/package/@accordproject/cicero-ui)
@@ -15,7 +14,7 @@
 - [Template Library](https://templates.accordproject.org/)
 - [Models](https://models.accordproject.org/)
 - [Template Studio](https://studio.accordproject.org/)
-- Template Studio v2
+- [Template Studio v2](https://accordproject-studio.netlify.com/)
 - [Documentation](https://docs.accordproject.org/)
 
 ## VSCode Marketplace:
@@ -34,6 +33,16 @@
 - Changes to language specific specifications (i.e. unicode, parser, syntax)
 ### 🚀 New Feature
 - Added functionality which is noteworthy
+### 🛰 New Command Line
+- Added features to CLI of Ergo, Cicero, or Concerto
+### 🦋 Ergo
+- Support from lower in the stack from Ergo
+### 📚 Standard Library
+- Updates to the function library within Ergo
+### ⚙️ Compiler
+- Updates to the Ergo compiler
+### 🏗 Build
+- Improved capabilities within Ergo
 ### 🐛 Bug Fix
 - Corrections to issues in production source code
 ### 🏃‍♀ Performance
