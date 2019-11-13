@@ -7,10 +7,12 @@ _(Backwards Compatible)_
 
 ## Base
 
-- [ ] Composer Concerto ([_Hyperledger_](https://github.com/hyperledger/composer-concerto))
-  - [ ] Relase: Manual (Dan Selman)
-- [ ] Composer Concerto Tools ([_Hyperledger_](https://github.com/hyperledger/composer-concerto-tools))
-  - [ ] Relase: Manual (Dan Selman)
+- [ ] [Concerto](https://github.com/accordproject/concerto)
+  - [ ] Release notes
+  - [ ] Release on GitHub
+- [ ] [Markdown Transform](https://github.com/accordproject/markdown-transform)
+  - [ ] Release notes
+  - [ ] Release on GitHub
 - [ ] [Markdown Editor](https://github.com/accordproject/markdown-editor)
   - [ ] Release notes
   - [ ] Release on GitHub
@@ -40,7 +42,11 @@ _(Backwards Compatible)_
 ## UI & Editors
 
 - [ ] [Template Studio v1](https://github.com/accordproject/template-studio)
+- [ ] [Concerto UI](https://github.com/accordproject/concerto-ui)
+  - [ ] Release notes
+  - [ ] GitHub Release
 - [ ] [Cicero UI](https://github.com/accordproject/cicero-ui)
+  - [ ] Release notes
   - [ ] GitHub Release
 - [ ] [Template Studio v2](https://github.com/accordproject/template-studio-v2)
   - [ ] GitHub Release
@@ -67,11 +73,14 @@ _(Non-Backward Compatible)_
 
 ## Base
 
-- [ ] Composer Concerto ([_Hyperledger_](https://github.com/hyperledger/composer-concerto))
-  - [ ] Release (Dan Selman)
-- [ ] Composer Concerto Tools ([_Hyperledger_](https://github.com/hyperledger/composer-concerto-tools))
-  - [ ] Release (Dan Selman)
+- [ ] [Concerto](https://github.com/accordproject/concerto)
+  - [ ] Release notes
+  - [ ] Release on GitHub
+- [ ] [Markdown Transform](https://github.com/accordproject/markdown-transform)
+  - [ ] Release notes
+  - [ ] Release on GitHub
 - [ ] [Markdown Editor](https://github.com/accordproject/markdown-editor)
+  - [ ] Upgrade markdown-transform in `package.json`
   - [ ] Release notes
   - [ ] Release on GitHub
 
@@ -101,8 +110,11 @@ _(Non-Backward Compatible)_
 - [ ] [Template Studio v1](https://github.com/accordproject/template-studio)
   - [ ] Upgrade ergo, cicero, and markdown-editor in `package.json`
   - [ ] Netlify deployment
+- [ ] [Concerto UI](https://github.com/accordproject/concerto-ui)
+  - [ ] Release notes
+  - [ ] GitHub Release
 - [ ] [Cicero UI](https://github.com/accordproject/cicero-ui)
-  - [ ] Upgrade cicero and markdown-editor in `package.json`
+  - [ ] Upgrade markdown-editor in `package.json`
   - [ ] Release on GitHub
 - [ ] [Template Studio v2](https://github.com/accordproject/template-studio-v2)
   - [ ] Upgrade ergo, cicero, and markdown-editor in `package.json`
