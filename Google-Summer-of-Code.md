@@ -30,7 +30,7 @@ Initial work was started in this repository: https://github.com/accordproject/ci
 
 ## Model Editors and Transformation 
 ### [CiceroMark](https://docs.accordproject.org/docs/markup-cicero) to DOCX
-**Description**: Export an AP extended markdown document to MS Word DOCX format, ensuring that extensions (such as clauses) are preserved upon re-import.
+**Description**: Export an Accord Project extended markdown document to MS Word `.docx` format, ensuring that extensions (such as clauses) are preserved upon re-import. This will allow more flexibility and portability with round trip transformation of docx files to markdown and back which contain smart clause templates.
 
 **Learning Objectives**: Model transformation. Advanced JavaScript.
 
@@ -40,11 +40,11 @@ Initial work was started in this repository: https://github.com/accordproject/ci
 
 ### [Concerto](https://www.accordproject.org/projects/concerto/) Model Web Editor
 **Description**: 
-https://start.jhipster.tech/jdl-studio
+Description: Build a web class diagram editor that synchronises with a textual domain specific language. An open source example of this can be seen [here](https://start.jhipster.tech/jdl-studio).
 
-**Learning Objectives**: Build a web class diagram editor that synchronises with a textual domain specific language
+**Learning Objectives**: Data Modeling which complies with JSON, XML, Java, Go, Typescript, and Loopback.
 
-**Skills**: [Concerto](https://www.accordproject.org/projects/concerto/), Unified Modeling Language, Data Modelling, [React](https://reactjs.org/)
+**Skills**: [Concerto](https://www.accordproject.org/projects/concerto/), Unified Modeling Language, Data Modeling, [React](https://reactjs.org/)
 
 **Mentor**: Jolene Langlinais
 
