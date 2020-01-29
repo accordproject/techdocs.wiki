@@ -3,11 +3,11 @@
 ### Accord Project VSCode Extension
 **Description**: Develop an extension for editing Accord Project template objects, including functionality for testing, debugging, and improved syntax highlighting. This will drastically reduce the overhead for developers working with legal teams to design and execute smart contract templates. Syntax highlighting with error handling and suggestions will prove a great feature. [Current VSCode extension](https://marketplace.visualstudio.com/items?itemName=accordproject.cicero-vscode-extension)
 
-**Learning Objectives**: Develop an advanced VSCode extension for a domain specific language.
+**Challenges**: Develop expertise in VSCode extension (language server and VSCode API, VSCode shell, syntax highlighting), understand needs of different categories Accord Project users (drafting legal contract text or developers writing smart contract code or both).
 
 **Skills**: [Node.js](https://nodejs.org/en/), [Typescript](https://www.typescriptlang.org/)
 
-**Mentor**: Jerome Simeon
+**Mentor**: [Jerome Simeon](https://github.com/jeromesimeon)
 
 ### Cicero Word Plugin
 **Description**: Develop a MS Word Add-in for AP templates. This will provide integration with one of the most used platforms by lawyers. Allowing non-technical users to interact with Accord Project templates in an environment without code will greatly expand the accessibility to the technology.
