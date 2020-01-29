@@ -16,7 +16,7 @@ We also welcome students' input on those projects or alternative project proposa
 
 ### Cicero Word Plugin
 **Description**: Develop a MS Word Add-in for AP templates. This will provide integration with one of the most used platforms by lawyers. Allowing non-technical users to interact with Accord Project templates in an environment without code will greatly expand the accessibility to the technology.
-Initial work was started in this repository: https://github.com/accordproject/cicero-word-add-in
+Initial work was started in [this repository](https://github.com/accordproject/cicero-word-add-in).
 
 **Challenges**: Understand how to implement an advanced MS Word Add-in with React technology.
 
@@ -44,8 +44,7 @@ Initial work was started in this repository: https://github.com/accordproject/ci
 **Mentor**: [Jolene Langlinais](https://github.com/irmerk)
 
 ### [Concerto](https://www.accordproject.org/projects/concerto/) Model Web Editor
-**Description**: 
-Description: Build a web class diagram editor that synchronises with a textual domain specific language. An open source example of this can be seen [here](https://start.jhipster.tech/jdl-studio).
+**Description**: Build a web class diagram editor that synchronizes with a textual domain specific language. An open source example of this can be seen [here](https://start.jhipster.tech/jdl-studio).
 
 **Challenges**: Advanced Data Modeling. Understand data model differences (between JSON, XML, Java, Go, Typescript, and Loopback).
 
@@ -56,7 +55,7 @@ Description: Build a web class diagram editor that synchronises with a textual d
 ## Programming Languages, Blockchain and Compilation
 
 ### [WASM](https://webassembly.org/) support for Accord Project Templates
-**Description**: Implement a new Web Assembly compiler backend for Accord Project's smart contract language (Ergo). This will allow Accord Project users to deploy their contracts to any WASM platform or allow any WASM user to call Accord Project templates. See also the GitHub issue https://github.com/accordproject/ergo/issues/727
+**Description**: Implement a new Web Assembly compiler backend for Accord Project's smart contract language (Ergo). This will allow Accord Project users to deploy their contracts to any WASM platform or allow any WASM user to call Accord Project templates. See also the [Ergo GitHub Issue 727](https://github.com/accordproject/ergo/issues/727).
 
 **Challenges**: Understand Web Assembly (instruction set, execution), understand and modify Ergo compiler pipeline.
 
@@ -65,7 +64,7 @@ Description: Build a web class diagram editor that synchronises with a textual d
 **Mentor**: [Jerome Simeon](https://github.com/jeromesimeon)
 
 ### Decision Modelling Notation (DMN) extension to Ergo
-**Description**: Extend the Ergo smart contract language with support for decision models (https://en.wikipedia.org/wiki/Decision_Model_and_Notation, https://bpmn.io). This will allow users to express complex decisions as part of their Accord Project smart legal contracts.
+**Description**: Extend the Ergo smart contract language with support for [decision models](https://en.wikipedia.org/wiki/Decision_Model_and_Notation) ([example](https://bpmn.io)). This will allow users to express complex decisions as part of their Accord Project smart legal contracts.
 
 **Challenges**: Understand DMN models. Develop and extension that capture key decision model use cases with a nice Ergo syntax.
 
@@ -84,7 +83,7 @@ Description: Build a web class diagram editor that synchronises with a textual d
 **Mentor**: [Dan Selman](https://github.com/dselman)
 
 ### Multilingual Legal Clause Support
-**Description**: Support legal contracts and clauses in more than one language or jurisdiction.
+**Description**: Support legal contracts and clauses in more than one language or jurisdiction, which will vastly improve the reach and applicability of our tools to share legally enforceable agreements across the globe.
 
 **Challenges**: Understand tools and best practices for internationalisation: [I18N](https://en.wikipedia.org/wiki/Internationalization_and_localization), G10N, model extensions, verbalization.
 
