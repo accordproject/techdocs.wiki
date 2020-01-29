@@ -56,7 +56,7 @@ Description: Build a web class diagram editor that synchronises with a textual d
 ## Programming Languages, Blockchain and Compilation
 
 ### [WASM](https://webassembly.org/) support for Accord Project Templates
-**Description**: Implement a new Web Assembly compiler backend for Accord Project's smart contract language (Ergo). This will allow Accord Project users to deploy their contracts to any WASM platform or allow any WASM user to call Accord Project templates.
+**Description**: Implement a new Web Assembly compiler backend for Accord Project's smart contract language (Ergo). This will allow Accord Project users to deploy their contracts to any WASM platform or allow any WASM user to call Accord Project templates. See also the GitHub issue https://github.com/accordproject/ergo/issues/727
 
 **Challenges**: Understand Web Assembly (instruction set, execution), understand and modify Ergo compiler pipeline.
 
