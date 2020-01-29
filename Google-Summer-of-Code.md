@@ -1,4 +1,7 @@
 # Accord Project: Google Summer of Code Ideas List
+
+The following are project ideas. We welcome student's input or alternative project proposals in the different areas listed below.
+
 ## Template Editing and Developer Experience 
 ### Accord Project VSCode Extension
 **Description**: Develop an extension for editing Accord Project template objects, including functionality for testing, debugging, and improved syntax highlighting. This will drastically reduce the overhead for developers working with legal teams to design and execute smart contract templates. Syntax highlighting with error handling and suggestions will prove a great feature. [Current VSCode extension](https://marketplace.visualstudio.com/items?itemName=accordproject.cicero-vscode-extension)
@@ -55,33 +58,33 @@ Description: Build a web class diagram editor that synchronises with a textual d
 
 **Challenges**: Understand Web Assembly (instruction set, execution), understand and modify Ergo compiler pipeline.
 
-**Skills**: Functional Programming, Compilers, OCaml or Coq
+**Skills**: Functional Programming, Compilers, [OCaml](https://ocaml.org) and/or [Coq](https://coq.inria.fr)
 
 **Mentor**: [Jerome Simeon](https://github.com/jeromesimeon)
 
 ### Decision Modelling Notation (DMN) extension to Ergo
-**Description**: Extend the Ergo smart contract language with support for decision models (https://en.wikipedia.org/wiki/Decision_Model_and_Notation, https://bpmn.io). This will allow users to easily capture decisions as part of their Accord Project smart legal contracts.
+**Description**: Extend the Ergo smart contract language with support for decision models (https://en.wikipedia.org/wiki/Decision_Model_and_Notation, https://bpmn.io). This will allow users to express complex decisions as part of their Accord Project smart legal contracts.
 
 **Challenges**: Understand DMN models. Develop and extension that capture key decision model use cases with a nice Ergo syntax.
 
-**Skills**: Parser technology, JavaScript and OCaml
+**Skills**: Parser technologies, JavaScript and [OCaml](https://ocaml.org)
 
 **Mentor**: [Jerome Simeon](https://github.com/jeromesimeon)
 
 ## Other
 ### Natural Language Legal Clause Detection
-**Description**: Identify instances of Accord Project template text within source CiceroMark documents.
+**Description**: Develop a tool which can identify instances of Accord Project template text within source legal documents (from raw text, CiceroMark, pdf, etc). This will allow users to load an existing legal document and convert it automatically into an executable Accord Project contract.
 
-**Learning Objectives**: Fuzzy text matching, entity extraction, natural language processing
+**Challenges**: Understand relevant machine learning techniques (e.g., Fuzzy text matching, entity extraction), learn how to use existing natural language processing libraries or build your own.
 
 **Skills**: Natural Language Processing (NLP), Artificial Intelligence (AI)
 
 **Mentor**: [Dan Selman](https://github.com/dselman)
 
 ### Multilingual Legal Clause Support
-**Description**: Support legal contracts and clauses in more than one language or jurisdiction
+**Description**: Support legal contracts and clauses in more than one language or jurisdiction.
 
-**Learning Objectives**: [I18N](https://en.wikipedia.org/wiki/Internationalization_and_localization), G10N, model extensions, verbalization
+**Challenges**: Understand tools and best practices for internationalisation: [I18N](https://en.wikipedia.org/wiki/Internationalization_and_localization), G10N, model extensions, verbalization.
 
 **Skills**: JavaScript
 
