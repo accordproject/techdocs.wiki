@@ -66,11 +66,11 @@ Initial work was started in [this repository](https://github.com/accordproject/c
 ### Decision Model and Notation (DMN) extension to Ergo
 **Description**: Extend the Ergo smart contract language with support for [decision models](https://en.wikipedia.org/wiki/Decision_Model_and_Notation) ([example](https://bpmn.io)). This will allow users to express complex decisions as part of their Accord Project smart legal contracts.
 
-**Challenges**: Understand DMN models. Develop and extension that capture key decision model use cases with a nice Ergo syntax.
+**Challenges**: Understand DMN models. Develop an extension that captures key decision model use cases with a nice Ergo syntax.
 
 **Skills**: Parser technologies, JavaScript and [OCaml](https://ocaml.org)
 
-**Mentor**: [Jerome Simeon](https://github.com/jeromesimeon)
+**Mentor**: [Matt Roberts](https://github.com/mttrbrts)
 
 ## Other
 ### Natural Language Legal Clause Detection
