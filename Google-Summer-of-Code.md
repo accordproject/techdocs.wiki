@@ -80,7 +80,7 @@ Initial work was started in [this repository](https://github.com/accordproject/c
 
 **Skills**: Natural Language Processing (NLP), Artificial Intelligence (AI)
 
-**Mentor**: [Dan Selman](https://github.com/dselman),[Adriaan Pelzer](https://github.com/adriaan-pelzer)
+**Mentor**: [Dan Selman](https://github.com/dselman), [Adriaan Pelzer](https://github.com/adriaan-pelzer)
 
 ### Multilingual Legal Clause Support
 **Description**: Support legal contracts and clauses in more than one language or jurisdiction, which will vastly improve the reach and applicability of our tools to share legally enforceable agreements across the globe.
