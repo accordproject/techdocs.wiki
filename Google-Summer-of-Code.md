@@ -22,7 +22,7 @@ Initial work was started in [this repository](https://github.com/accordproject/c
 
 **Skills**: [React](https://reactjs.org/), [MS Word Add-in API](https://docs.microsoft.com/en-us/office/dev/add-ins/reference/overview/word-add-ins-reference-overview)
 
-**Mentor**: [Dan Selman](https://github.com/dselman)
+**Mentor**: [Dan Selman](https://github.com/dselman), [Diana Lease](https://github.com/dianalease)
 
 ### Google Docs Extension
 **Description**: Similar to the MS Word Add-in, a Google Docs Add-in for AP templates will provide integration with a highly used platform for contract creation. This will further the drive to non-technical users being able to interact with Accord Project templates in an environment without needing to code anything.
@@ -31,7 +31,7 @@ Initial work was started in [this repository](https://github.com/accordproject/c
 
 **Skills**: [React](https://reactjs.org/), [Google Docs API](https://developers.google.com/docs/api)
 
-**Mentor**: [Dan Selman](https://github.com/dselman)
+**Mentor**: [Dan Selman](https://github.com/dselman), [Diana Lease](https://github.com/dianalease)
 
 ## Model Editing and Transformation 
 ### [CiceroMark](https://docs.accordproject.org/docs/markup-cicero) to DOCX
@@ -50,7 +50,7 @@ Initial work was started in [this repository](https://github.com/accordproject/c
 
 **Skills**: [Concerto](https://www.accordproject.org/projects/concerto/), Unified Modeling Language, Data Modeling, [React](https://reactjs.org/)
 
-**Mentor**: [Jolene Langlinais](https://github.com/irmerk)
+**Mentor**: [Jolene Langlinais](https://github.com/irmerk), [Diana Lease](https://github.com/dianalease)
 
 ## Programming Languages, Blockchain and Compilation
 
