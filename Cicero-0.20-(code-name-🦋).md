@@ -1,10 +1,10 @@
 ## Installation
 
-1. Ergo `0.20.1` [Release Notes](https://github.com/accordproject/ergo/releases/tag/v0.20.1). To install the command line:
+1. Ergo `0.20.9` [Release Notes](https://github.com/accordproject/ergo/releases/tag/v0.20.9). To install the command line:
 ```
 npm install -g @accordproject/ergo-cli
 ```
-2. Cicero `0.20.1` [Release Notes](https://github.com/accordproject/cicero/releases/tag/v0.20.1). To install the command line:
+2. Cicero `0.20.9` [Release Notes](https://github.com/accordproject/cicero/releases/tag/v0.20.9). To install the command line:
 ```
 npm install -g @accordproject/cicero-cli
 ```
