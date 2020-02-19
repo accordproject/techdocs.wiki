@@ -4,8 +4,8 @@
 - [Concerto](https://www.npmjs.com/package/@accordproject/concerto-cli)
 - [Ergo](https://www.npmjs.com/package/@accordproject/ergo-cli)
 - [Cicero](https://www.npmjs.com/package/@accordproject/cicero-cli)
-- [Markdown Transform](https://www.npmjs.com/accordproject/markdown-cli)
-- [Markdown Editor](https://www.npmjs.com/accordproject/markdown-editor)
+- [Markdown Transform](https://www.npmjs.com/@accordproject/markdown-cli)
+- [Markdown Editor](https://www.npmjs.com/@accordproject/markdown-editor)
 - [Cicero UI](https://www.npmjs.com/package/@accordproject/cicero-ui)
 
 ## GitHub:
@@ -26,7 +26,7 @@
 ***
 
 
-# Notes Structure
+# Release Notes Structure
 ### 💥 Breaking Change
 - #<Issue/PR>: Summary Title (@user)
   - Specifics if needed here
