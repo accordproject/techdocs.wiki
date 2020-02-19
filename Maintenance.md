@@ -27,7 +27,7 @@ _(Backwards Compatible)_
   - [ ] Release notes
   - [ ] Release on GitHub
 
-## Content
+## Libraries
 
 - [ ] [Models Library](https://github.com/accordproject/models) **if** Concerto is updated
   - [ ] Upgrade Concerto in `package.json`
