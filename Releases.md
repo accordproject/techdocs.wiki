@@ -6,6 +6,7 @@
 - [Cicero](https://www.npmjs.com/package/@accordproject/cicero-cli)
 - [Markdown Transform](https://www.npmjs.com/@accordproject/markdown-cli)
 - [Markdown Editor](https://www.npmjs.com/@accordproject/markdown-editor)
+- [Concerto UI](https://www.npmjs.com/package/@accordproject/concerto-ui-react)
 - [Cicero UI](https://www.npmjs.com/package/@accordproject/cicero-ui)
 
 ## GitHub:
@@ -22,9 +23,7 @@
 ## VSCode Marketplace:
 - [Cicero VSCode Extension](https://marketplace.visualstudio.com/items?itemName=accordproject.cicero-vscode-extension)
 
-
 ***
-
 
 # Release Notes Structure
 ### 💥 Breaking Change
