@@ -54,3 +54,5 @@
 - Additions or edits to docs for accessibility to information or guides
 ### 🏠 Internal
 - Updates to factors which concern contributors and maintainers (i.e. tests or licensing)
+### 🖐 Regression
+- A rollback of code, usually a mistake that was merged in
