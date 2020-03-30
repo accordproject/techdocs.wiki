@@ -12,7 +12,7 @@ We also welcome students' input on those projects or alternative project proposa
 
 **Skills**: [Node.js](https://nodejs.org/en/), [Typescript](https://www.typescriptlang.org/)
 
-**Mentor**: [Jerome Simeon](https://github.com/jeromesimeon)
+**Mentor**: [Jerome Simeon](https://github.com/jeromesimeon) [Adrian Fletcher](https://github.com/adrianffletcher)
 
 ### Cicero Word Plugin
 **Description**: Develop a MS Word Add-in for AP templates. This will provide integration with one of the most used platforms by lawyers. Allowing non-technical users to interact with Accord Project templates in an environment without code will greatly expand the accessibility to the technology.
