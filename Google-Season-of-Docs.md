@@ -10,7 +10,7 @@ We also welcome applicants' input on those projects or alternative project propo
 
 **Related Material**: [Current documentation](https://docs.accordproject.org/)
 
-Mentor: [Jolene Langlinais](https://github.com/irmerk)
+**Mentor**: [Dan Selman](https://github.com/dselman)
 
 ### Documentation with Playground
 **Description**: Add a sort of “_Try it!_” button in the documentation where you could run: CiceroMark templates and Ergo statements  and see the output. This should investigate the use of [Docusaurus 2](https://v2.docusaurus.io/) with plugins which it seems would provide a nice way to support this kind of functionality.
