@@ -6,7 +6,8 @@
 - [Cicero](https://www.npmjs.com/package/@accordproject/cicero-cli)
 - [Markdown Transform](https://www.npmjs.com/@accordproject/markdown-cli)
 - [Markdown Editor](https://www.npmjs.com/@accordproject/markdown-editor)
-- [Concerto UI](https://www.npmjs.com/package/@accordproject/concerto-ui-react)
+- [Text Editor](https://www.npmjs.com/@accordproject/text-editor)
+- [Concerto UI](https://www.npmjs.com/package/@accordproject/concerto-ui)
 - [Cicero UI](https://www.npmjs.com/package/@accordproject/cicero-ui)
 
 ## GitHub:
@@ -17,7 +18,6 @@
 - [Template Library](https://templates.accordproject.org/)
 - [Models](https://models.accordproject.org/)
 - [Template Studio](https://studio.accordproject.org/)
-- [Template Studio v2](https://accordproject-studio.netlify.com/)
 - [Documentation](https://docs.accordproject.org/)
 
 ## VSCode Marketplace:
