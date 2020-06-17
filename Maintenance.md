@@ -13,9 +13,6 @@ _(Backwards Compatible)_
 - [ ] [Markdown Transform](https://github.com/accordproject/markdown-transform)
   - [ ] Release notes
   - [ ] Release on GitHub
-- [ ] [Markdown Editor](https://github.com/accordproject/markdown-editor)
-  - [ ] Release notes
-  - [ ] Release on GitHub
 
 ## Core
 
@@ -42,13 +39,8 @@ _(Backwards Compatible)_
 ## UI & Editors
 
 - [ ] [Template Studio v1](https://github.com/accordproject/template-studio)
-- [ ] [Concerto UI](https://github.com/accordproject/concerto-ui)
+- [ ] [Web Components](https://github.com/accordproject/web-components)
   - [ ] Release notes
-  - [ ] GitHub Release
-- [ ] [Cicero UI](https://github.com/accordproject/cicero-ui)
-  - [ ] Release notes
-  - [ ] GitHub Release
-- [ ] [Template Studio v2](https://github.com/accordproject/template-studio-v2)
   - [ ] GitHub Release
 - [ ] [Cicero VSCode Extension](https://github.com/accordproject/cicero-vscode-extension)
   - [ ] Update version in package.json (client/server)
@@ -79,10 +71,6 @@ _(Non-Backward Compatible)_
 - [ ] [Markdown Transform](https://github.com/accordproject/markdown-transform)
   - [ ] Release notes
   - [ ] Release on GitHub
-- [ ] [Markdown Editor](https://github.com/accordproject/markdown-editor)
-  - [ ] Upgrade markdown-transform in `package.json`
-  - [ ] Release notes
-  - [ ] Release on GitHub
 
 ## Core
 
@@ -110,15 +98,9 @@ _(Non-Backward Compatible)_
 - [ ] [Template Studio v1](https://github.com/accordproject/template-studio)
   - [ ] Upgrade ergo, cicero, and markdown-editor in `package.json`
   - [ ] Netlify deployment
-- [ ] [Concerto UI](https://github.com/accordproject/concerto-ui)
+- [ ] [Web Components](https://github.com/accordproject/web-components)
   - [ ] Release notes
   - [ ] GitHub Release
-- [ ] [Cicero UI](https://github.com/accordproject/cicero-ui)
-  - [ ] Upgrade markdown-editor in `package.json`
-  - [ ] Release on GitHub
-- [ ] [Template Studio v2](https://github.com/accordproject/template-studio-v2)
-  - [ ] Upgrade ergo, cicero, and markdown-editor in `package.json`
-  - [ ] Release on GitHub
 - [ ] [Cicero VSCode Extension](https://github.com/accordproject/cicero-vscode-extension)
   - [ ] Release on VSCode Marketplace
 
