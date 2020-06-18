@@ -1,11 +1,11 @@
-![Accord Project Dependency Diagram](https://github.com/accordproject/techdocs/blob/master/assets/APFlow.png)
+![Accord Project Dependency Diagram](https://github.com/accordproject/techdocs/blob/master/assets/APStack.png)
 
 ***
 
 # Patch Release 
 _(Backwards Compatible)_
 
-## Base
+## Core
 
 - [ ] [Concerto](https://github.com/accordproject/concerto)
   - [ ] Release notes
@@ -13,9 +13,6 @@ _(Backwards Compatible)_
 - [ ] [Markdown Transform](https://github.com/accordproject/markdown-transform)
   - [ ] Release notes
   - [ ] Release on GitHub
-
-## Core
-
 - [ ] [Ergo](https://github.com/accordproject/ergo)
   - [ ] Release notes
   - [ ] Release on GitHub
@@ -24,7 +21,7 @@ _(Backwards Compatible)_
   - [ ] Release notes
   - [ ] Release on GitHub
 
-## Libraries
+## User Code / Libraries
 
 - [ ] [Models Library](https://github.com/accordproject/models) **if** Concerto is updated
   - [ ] Upgrade Concerto in `package.json`
@@ -38,7 +35,7 @@ _(Backwards Compatible)_
 
 ## UI & Editors
 
-- [ ] [Template Studio v1](https://github.com/accordproject/template-studio)
+- [ ] [Template Studio](https://github.com/accordproject/template-studio)
 - [ ] [Web Components](https://github.com/accordproject/web-components)
   - [ ] Release notes
   - [ ] GitHub Release
@@ -63,7 +60,7 @@ _(Backwards Compatible)_
 # Major / Minor Release
 _(Non-Backward Compatible)_
 
-## Base
+## Core
 
 - [ ] [Concerto](https://github.com/accordproject/concerto)
   - [ ] Release notes
@@ -71,9 +68,6 @@ _(Non-Backward Compatible)_
 - [ ] [Markdown Transform](https://github.com/accordproject/markdown-transform)
   - [ ] Release notes
   - [ ] Release on GitHub
-
-## Core
-
 - [ ] [Ergo](https://github.com/accordproject/ergo)
   - [ ] Upgrade Concerto in `package.json`
   - [ ] Release on GitHub
@@ -81,7 +75,7 @@ _(Non-Backward Compatible)_
   - [ ] Upgrade Ergo in `package.json`
   - [ ] Release on GitHub
 
-## Content
+## User Code / Libraries
 
 - [ ] [Models Library](https://github.com/accordproject/models)
   - [ ] Upgrade Concerto in `package.json`
