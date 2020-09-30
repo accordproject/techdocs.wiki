@@ -18,4 +18,5 @@
 
 ### Major Releases
 
-* [Cicero](https://github.com/accordproject/techdocs/wiki/Cicero-0.20-(code-name-%F0%9F%A6%8B))
+* [Cicero 0.21](https://github.com/accordproject/cicero/releases/tag/v0.21.0)
+* [Cicero 0.20](https://github.com/accordproject/techdocs/wiki/Cicero-0.20-(code-name-%F0%9F%A6%8B))
