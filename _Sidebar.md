@@ -14,7 +14,7 @@
 
 ### Community Projects
 
-* [GSoC 2020](https://github.com/accordproject/techdocs/wiki/Google-Summer-of-Code)
+* [GSoC 2020](https://github.com/accordproject/techdocs/wiki/Google-Summer-of-Code-2020)
 * [GSoD 2020](https://github.com/accordproject/techdocs/wiki/Google-Summer-of-Docs)
 
 ### Major Releases
