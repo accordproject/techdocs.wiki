@@ -1,4 +1,4 @@
-# Accord Project: Google Summer of Code Ideas List
+# Accord Project: Google Summer of Code 2020 Ideas List
 
 Below are a list of project ideas organised by technical areas relevant to the Accord Project: user interface, data modelling, languages and compilers, blockchain, and natural language processing.
 
