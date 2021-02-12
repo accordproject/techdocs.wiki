@@ -32,7 +32,7 @@ We also welcome students' input on those projects or alternative project proposa
 
 **Description**: Add pop-ups to Contract Editor UI for editing variables in contracts. Providing a modal pop-up to edit variables would be useful as it would constrain users from entering bad data. The variables could be rendered as links in the contract text, and clicking on a variable should open the appropriate pop-up. Find more context in [this Issue](https://github.com/accordproject/web-components/issues/73)
 
-**Challenges**: The main hurdle is to create a pop-up that works for one specific variable and data type. This would need to be accessible and thoroughly tested. We can then move on and use this as a template for further variable data support.
+**Challenges**: The main hurdle is to create a pop-up that works for one specific variable and data type. This would need to be accessible and thoroughly tested. We can then move on and use this as a template for further variable data support. Form field validation, multiple data types such as address, currency, date/time, etc.
 
 **Skills**: JavaScript, React, [SlateJS][slate]
 
