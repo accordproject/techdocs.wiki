@@ -18,7 +18,7 @@ We also welcome students' input on those projects or alternative project proposa
 
 ### Signing Templates and Signing Contracts
 
-**Description**: It would be lovely to be able to sign templates. (to authenticate the source). And to sign contracts (to authenticate the contract signatories)
+**Description**: It would be lovely to be able to sign templates. (to authenticate the source). And to sign contracts (to authenticate the contract signatories). More context can be found in the Issues around [signing the contract / identify & digital signatures](https://github.com/accordproject/cicero/issues/558), [signature blocks in the document itself](https://github.com/accordproject/cicero/issues/557), and [signing the template archive](https://github.com/accordproject/cicero/issues/262)
 
 **Challenges**: We have a stalled PR open on this that can be used as a starting point
 
