@@ -56,7 +56,7 @@ We also welcome students' input on those projects or alternative project proposa
 
 **Description**: Mapping between the natural language text of a contract and attempting to classify data types such as monetary amounts, dates and legal specific terms such as agreement parties etc. into cicero variables from the existing model library
 
-**Challenges**: TBD...
+**Challenges**: NLP for entity extraction, Weak Labelling using the Snorkle Framework, combining Machine Learning and heuristics
 
 **Skills**: Python, Natural Language Processing, Weak Labelling
 
