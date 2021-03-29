@@ -14,7 +14,7 @@ We also welcome students' input on those projects or alternative project proposa
 
 **Skills**: JavaScript
 
-**Mentor**: [Jolene Langlinais][JoleneLanglinais], [Aman Sharma][AmanSharma], [Dan Selman][DanSelman], [Tom Brooke][TomBrooke]
+**Mentor**: ~[Jolene Langlinais][JoleneLanglinais],~ [Aman Sharma][AmanSharma], [Dan Selman][DanSelman], [Tom Brooke][TomBrooke]
 
 ### Signing Templates and Signing Contracts
 
@@ -28,15 +28,17 @@ We also welcome students' input on those projects or alternative project proposa
 
 ## Template Editing and Developer Experience
 
-### Contract Editor Pop-ups
+### ~Contract Editor Pop-ups~
 
-**Description**: Add pop-ups to Contract Editor UI for editing variables in contracts. Providing a modal pop-up to edit variables would be useful as it would constrain users from entering bad data. The variables could be rendered as links in the contract text, and clicking on a variable should open the appropriate pop-up. Find more context in [this Issue](https://github.com/accordproject/web-components/issues/73)
+#### IDEA REMOVED: Due to changed life circumstances, original mentors are unable to dedicate enough time to support this project in Google Summer of Code 2021.
 
-**Challenges**: The main hurdle is to create a pop-up that works for one specific variable and data type. This would need to be accessible and thoroughly tested. We can then move on and use this as a template for further variable data support. Form field validation, multiple data types such as address, currency, date/time, etc.
+**Description**: ~Add pop-ups to Contract Editor UI for editing variables in contracts. Providing a modal pop-up to edit variables would be useful as it would constrain users from entering bad data. The variables could be rendered as links in the contract text, and clicking on a variable should open the appropriate pop-up. Find more context in [this Issue](https://github.com/accordproject/web-components/issues/73)~
 
-**Skills**: JavaScript, React, [SlateJS][slate]
+**Challenges**: ~The main hurdle is to create a pop-up that works for one specific variable and data type. This would need to be accessible and thoroughly tested. We can then move on and use this as a template for further variable data support. Form field validation, multiple data types such as address, currency, date/time, etc.~
 
-**Mentor**: [Jolene Langlinais][JoleneLanglinais], [Diana Lease][DianaLease], [Michael Grover][MichaelGrover]
+**Skills**: ~JavaScript, React, [SlateJS][slate]~
+
+**Mentor**: ~[Jolene Langlinais][JoleneLanglinais], [Diana Lease][DianaLease], [Michael Grover][MichaelGrover]~
 
 ## Programming Languages, Blockchain and Compilation
 
