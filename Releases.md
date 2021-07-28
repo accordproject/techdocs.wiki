@@ -74,9 +74,13 @@ GITHUB_AUTH=[YOUR_PERSONAL_ACCESS_TOKEN] npm run changelog:unreleased
 ### ⚙️ Compiler
 - Updates to the Ergo compiler
 ### 🏗 Build
-- Improved capabilities within Ergo
+- Improved build process
 ### 🐛 Bug Fix
 - Corrections to issues in production source code
+### Dependency Upgrade
+- ↗️
+### Security
+- 🛡️
 ### 🏃‍♀ Performance
 - Improvements to code efficiency
 ### 💅 Polish
