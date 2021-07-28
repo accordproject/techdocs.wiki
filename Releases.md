@@ -77,10 +77,10 @@ GITHUB_AUTH=[YOUR_PERSONAL_ACCESS_TOKEN] npm run changelog:unreleased
 - Improved build process
 ### 🐛 Bug Fix
 - Corrections to issues in production source code
-### Dependency Upgrade
-- ↗️
-### Security
-- 🛡️
+### ↗️ Dependencies
+- Upgrade to dependencies
+### 🛡️Security
+- Fix to vulnerability or improved code safety
 ### 🏃‍♀ Performance
 - Improvements to code efficiency
 ### 💅 Polish
