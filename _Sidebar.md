@@ -16,7 +16,7 @@
 
 * [GSoC 2020](https://github.com/accordproject/techdocs/wiki/Google-Summer-of-Code-2020)
 * [GSoC 2021](https://github.com/accordproject/techdocs/wiki/Google-Summer-of-Code-2021)
-* [GSoD 2020](https://github.com/accordproject/techdocs/wiki/Google-Summer-of-Docs)
+* [GSoC 2023](https://github.com/accordproject/techdocs/wiki/Google-Summer-of-Code-2023)
 
 ### Major Releases
 
