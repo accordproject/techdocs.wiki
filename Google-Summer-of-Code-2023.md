@@ -1,4 +1,4 @@
-# Accord Project: Google Summer of Code 2022 Ideas List
+# Accord Project: Google Summer of Code 2023 Ideas List
 
 ## Project Name: 
 
