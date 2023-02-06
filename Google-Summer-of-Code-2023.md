@@ -5,7 +5,7 @@ The standard timeline accounts for 12 week coding projects. Mentors and GSoC Con
 
 The idea behind the Accord Project Agreement Protocol (APAP) is to standardize the protocol for how such servers and agreement tools communicate. This way, a single Agreement Server can be re-used in multiple agreement tools, which in turn can support multiple templates with minimal effort.
 
-# Rust / WASM - Ergo Replacement
+## Rust / WASM - Ergo Replacement
 
 As part of our Ergo Replacement project, the intention is to replace the logic component of Accord Project smart legal agreements (currently written in Ergo) with other mainstream languages.
 
