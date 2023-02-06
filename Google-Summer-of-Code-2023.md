@@ -32,3 +32,21 @@ Integrating with Avalanche, AWS DLT, or other blockchain solutions
 ## Business tools Integrations
 
 Integrating with business solution systems (like Stripe) and creating Concerto models that can be plugged into those systems
+
+## Support for Union Types in Concerto Schema Language
+
+Extend the modelling language to support discriminated unions as a primitive type, e.g.
+
+```cs
+concept Agreement {
+  o Individual | Company seller
+}
+```
+
+[GitHub Issue](https://github.com/accordproject/concerto/issues/292)
+
+## Numeric Type improvements in Concerto Schema Language
+
+Extend the modelling language to support BigInts, Decimals, and proper treatment of Integers, Longs and Doubles.
+
+[GitHub Issue](https://github.com/accordproject/concerto/issues/189)
