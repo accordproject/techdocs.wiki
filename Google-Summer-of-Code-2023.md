@@ -23,7 +23,7 @@ Options for CTO and TemplateMark / CiceroMark integrations include using Rust Ma
 
 ## NLP & Generative models
 
-nvestigate the application of recent advances in Generative NLP Large Language Models to generate Concerto Models and executable clause implementations. There is an opportunity to extend existing work using BERT Transformers from http://accordproject/labs-cicero-classify
+nvestigate the application of recent advances in Generative NLP Large Language Models to generate Concerto Models and executable clause implementations. There is an opportunity to extend existing work using BERT Transformers from github.com/accordproject/labs-cicero-classify
 
 ## DLT Integrations
 
