@@ -18,11 +18,11 @@ A much improved https://playground.accordproject.org website, integrated with sa
 
 ## 2. Model Creation AI Assistant (Co-Pilot)
 
-Assist users creating Concerto models using an in-context AI assistant (co-pilot). Design a user experience and support multiple foundational AI models, for example: OpenAI, Bard, Anthropic etc. Develop the required LLM prompts and measure their effectiveness. Ensure users understand the data they are sharing and opt-in to AI assistance. Review similar efforts from across the industry, e.g. GitHub, Repl.it, Google, and others.
+Assist users creating [Concerto models](https://concerto.accordproject.org) using an in-context AI assistant (co-pilot). Design a user experience and support multiple foundational AI models, for example: OpenAI, Bard, Anthropic etc. Develop the required LLM prompts and measure their effectiveness. Ensure users understand the data they are sharing and opt-in to AI assistance. Review similar efforts from across the industry, e.g. GitHub, Repl.it, Google, and others.
 
 ## Expected Outcomes:
 
-User interaction to trigger the co-pilot, from within VSCode and/or Playground, or other chatbot bot marketplace/experience.
+User interaction to trigger the co-pilot, from within the existing VSCode web-extension and/or [Playground](https://playground.accordproject.org), or other chatbot bot [marketplace](https://openai.com/blog/introducing-gpts)/experience.
 
 Ability to configure API keys required
 
