@@ -44,31 +44,43 @@ TypeScript, Basic Knowledge of ChatGPT, or similar
 #### Expected difficulty: 
 Medium 
 
-## 3.
+## 3. Import Aliasing
+
+Concerto language supports reusing of terms defined in other model definition files through imports. We can import a single or multiple terms. However, imported or defined, a term can only exist once in a model file. If we can alias an import then we can free ourselves from this limitation, in case we either already have a term with the same name in the model file or we want to use two terms that share the same name that are imported.
 
 #### Expected Outcomes:
-
+Concerto language is extended to allow import aliasing. Concerto runtime can work with aliased imports.
 
 #### Skills required/preferred: 
+Familiarity with Parser Expression Grammars, Code Generation, JavaScript
 
 #### Possible Mentors: 
+Ertugrul Karademir, Muhammed Abdulkadir
 
 #### Expected size of project:
+175
 
 #### Expected difficulty: 
+Medium
 
-## 4.
+## 4. Rust Validator for Concerto
+
+Re-implement the current Concerto Validator in Rust so that it can be consumed from multiple languages (using FFI, WASM, etc. ). The reimplementation should replicate the existing behaviour of the current JavaScript validator. This should provide improvements in performance, reliability and portability
 
 #### Expected Outcomes:
-
+A validator that supports the full Concerto specification, written in Rust. Published to Cargo.
 
 #### Skills required/preferred: 
+Rust, Algorithms, Functional programming, Back end development, Rust API design.
 
 #### Possible Mentors: 
+Ertugrul Karedemir, Jamie Shorten
 
 #### Expected size of project:
+350 hours
 
 #### Expected difficulty: 
+Hard
 
 ## 5.
 
