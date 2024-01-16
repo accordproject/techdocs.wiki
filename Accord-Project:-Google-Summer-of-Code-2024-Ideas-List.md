@@ -44,8 +44,6 @@ TypeScript, Basic Knowledge of ChatGPT, or similar
 #### Expected difficulty: 
 Medium 
 
-***
-
 ## 3.
 
 #### Expected Outcomes:
