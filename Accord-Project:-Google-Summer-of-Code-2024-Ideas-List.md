@@ -4,30 +4,20 @@ Make major improvements to the existing [Accord Project Playground](https://play
 
 The project should also consider how the existing [Accord Project documentation](https://docs.accordproject.org), as well as the [Concerto documentation](https://concerto.accordproject.org/docs/intro) is integrated into an overall learning pathway and tutorial experience.
 
-Expected Outcomes:
+### Expected Outcomes:
 
 A much improved https://playground.accordproject.org website, integrated with samples, tutorials and with a much clearer set of getting started resources.
 
-Skills required/preferred: TypeScript, React, Information Design/Architecture. Good written English.
+Build a web application that allows new users to experiment and learn the Concerto schema language without installing any tools or runtimes. The app should support the loading of built-in samples, and demonstrate runtime features such as parsing, validation, comparison, transformation etc. The app should use the Monaco code-editor with support for syntax highlighting and in-line error highlighting. The app should be stateless, but could support sharing of persistent links to models through URL query parameters. The playground could integrate with the [Finchbot](https://finchbot.net/) for generating models from textual descriptions using Generative AI, or could work with the "Co-pilot project" below.
 
-Possible Mentors: Dan
+### Skills required/preferred: TypeScript, React, Information Design/Architecture. Good written English.
 
-Expected size of project (90, 175, or 350 hours): 350
+### Possible Mentors: @danselman, @sanketshevkar, @mttrbrts
 
-Expected difficulty (easy/medium/hard): Hard
-**Title: **Concerto Playground
+### Expected size of project: 350 hours
 
-**Detailed **Description (2-5 sentences): Build a web application that allows new users to experiment and learn the Concerto schema language without installing any tools or runtimes. The app should support the loading of built-in samples, and demonstrate runtime features such as parsing, validation, comparison, transformation etc. The app should use the Monaco code-editor with support for syntax highlighting and in-line error highlighting. The app should be stateless, but could support sharing of persistent links to models through URL query parameters. The playground could integrate with the [Finchbot](https://finchbot.net/) for generating models from textual descriptions using Generative AI, or could work with the "Co-pilot project" below.
+### Expected difficulty: Medium
 
-**Expected Outcomes:** 
-
-**Skills required/preferred: **JavaScript / TypeScript, ReactJS, Node.js
-
-**Possible Mentors: ** @danselman, @sanketshevkar, @mttrbrts
-
-**Expected size of project (90, 175, or 350 hours):** 350
-
-**Expected difficulty (easy/medium/hard): **Medium
 
 ***
 
