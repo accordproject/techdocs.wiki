@@ -16,22 +16,25 @@ A much improved https://playground.accordproject.org website, integrated with sa
 
 ### Expected difficulty: Medium
 
+## 2. Model Creation AI Assistant (Co-Pilot)
 
-***
+Assist users creating Concerto models using an in-context AI assistant (co-pilot). Design a user experience and support multiple foundational AI models, for example: OpenAI, Bard, Anthropic etc. Develop the required LLM prompts and measure their effectiveness. Ensure users understand the data they are sharing and opt-in to AI assistance. Review similar efforts from across the industry, e.g. GitHub, Repl.it, Google, and others.
 
-Title:
+## Expected Outcomes:
 
-Detailed Description (2-5 sentences):
+User interaction to trigger the co-pilot, from within VSCode and/or Playground, or other chatbot bot marketplace/experience.
 
-Expected Outcomes:
+Ability to configure API keys required
 
-Skills required/preferred:
+LLM Prompt Engineering required to assist the user while editing Concerto models
 
-Possible Mentors: 
+### Skills required/preferred: TypeScript, Basic Knowledge of ChatGPT, or similar
 
-Expected size of project (90, 175, or 350 hours):
+### Possible Mentors: @danselman
 
-Expected difficulty (easy/medium/hard): 
+### Expected size of project : 175 hours
+
+### Expected difficulty: Medium 
 
 ***
 
