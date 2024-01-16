@@ -1,4 +1,4 @@
-## Title: Playground and Getting Started Experience
+## 1. Playground and Getting Started Experience
 
 Make major improvements to the existing [Accord Project Playground](https://playground.accordproject.org) to provide a best-in-class web experience to learn and experiment with Accord Project technology. This work should take design and implementation inspiration from similar efforts for other leading programming languages, such as [TypeScript](https://www.typescriptlang.org/docs/) and its use of [TwoSlash](https://github.com/microsoft/TypeScript-Website/blob/v2/docs/Converting%20Twoslash%20Code%20Samples.md) for runnable code examples.
 
