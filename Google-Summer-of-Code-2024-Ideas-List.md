@@ -82,15 +82,21 @@ Ertugrul Karedemir, Jamie Shorten
 #### Expected difficulty: 
 Hard
 
-## 5.
+## 5. Linter for Concerto
+
+Write a linter in TypeScript for Concerto Source files. It should make use of existing functionality to validate the JSON AST of Concerto model against a set of rules. Rules should be defined in Typescript and which rules are run should be configurable.
 
 #### Expected Outcomes:
-
+A configurable linter program written in TypeScript and NodeJS.
 
 #### Skills required/preferred: 
+Algorithms, Functional programming, Back end development, NodeJS, TypeScript
 
 #### Possible Mentors: 
+Jamie Shorten, Sanket Shevkar
 
 #### Expected size of project:
+350 hours
 
 #### Expected difficulty: 
+Hard
