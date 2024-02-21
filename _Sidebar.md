@@ -5,7 +5,7 @@
 * [Contribution Guide Video](https://vimeo.com/462663809)
 * [Technology Overview Slides](https://github.com/accordproject/techdocs/blob/master/assets/Accord%20Project%20-%20Intro%20Overview%202020.pdf)
 * [Technology Overview Video](https://vimeo.com/showcase/7416919/video/463606848)
-* [Accord Project Slack](https://accord-project-slack-signup.herokuapp.com)
+* [Accord Project Discord](https://discord.com/invite/Zm99SKhhtA)
 
 ### [Guides](https://github.com/accordproject/techdocs/blob/master/DEVELOPERS.md)
 
