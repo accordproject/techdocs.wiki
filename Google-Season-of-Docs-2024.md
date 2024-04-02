@@ -91,9 +91,9 @@ Measuring Success:
 |                     |                                                                                                                                                                                |
 | :------------:      | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 |    **Month**        |                                                                                **Action Items**                                                                                |
-|    May              | Technical writer orientation, introduction with the community, maintainers and the TSC.Onboarding regarding Accord Project and reviewing existing state of the documentation.  |
-| June - October      |                We would like to work with the Technical Guide to implement the Documentation changes.Constant feedback, improvements and evaluation every month.               |
-|    November         |                                                                 Project completion, case study, and evaluation                                                                 |
+|    May              | - Technical writer orientation, introduction with the community, maintainers and the TSC. <br/>- Onboarding regarding Accord Project and reviewing existing state of the documentation.  |
+| June - October      |                - We would like to work with the Technical Guide to implement the Documentation changes. <br/>- Constant feedback, improvements and evaluation every month.               |
+|    November         |                                                                 - Project completion, case study, and evaluation                                                                 |
 
 ## Apply as a Technical Writer
 
