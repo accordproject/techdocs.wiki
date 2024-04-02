@@ -1,0 +1,106 @@
+## Overview of Accord Project<a id="overview-of-accord-project"></a>
+
+Accord Project champions the importance of contract text alongside computer-code when automating contracts. This is often referred to as Computable Contracts or Smart Legal Contracts. The Accord Project is a non-profit, collaborative, initiative developing an ecosystem and open source tools for computational contracts. The community includes participants from law firms, technology companies, universities, government and private individuals. Today, the community maintains a technology neutral foundation for smart legal contracts, based on the union of legal text with a machine readable data model, and machine executable logic. This definition of a smart legal contract is recognized across the industry, including by statutory and standards bodies. Accord Project is a top-level Linux Foundation project.
+
+
+## Changes to Accord Project Docs<a id="changes-to-accord-project-docs"></a>
+
+As part of our organization's evolution, we no longer maintain Ergo, Cicero, and the associated Template Studio and Library as components of our technology stack for creating smart legal contracts. Consequently, our documentation will undergo updates to reflect these changes. You can read more about our future strategy in this proposed [White-Paper](https://docs.google.com/document/d/1IUsWli1aio5_FhGZMafYrDtrVvCni_RJbCB9S5yzOCA/edit#heading=h.6lydv5mkkyz5).
+
+As a part of the overhaul, we'll be removing references to the packages, tools, and libraries that we no longer maintain, and updating the documentation to incorporate a new framework. This framework will focus on providing comprehensive tutorials, how-to guides, references, and discussions to support users in navigating our revised technology stack effectively.
+
+For prospective technical writers participating in Google Season of Docs, this presents an opportunity to contribute to the documentation overhaul. You'll have the chance to help us streamline and update our documentation to align with our revised technology stack and ensure that our users have access to accurate and up-to-date information as they navigate our platform.
+
+
+## Project Ideas<a id="project-ideas"></a>
+
+**Project Idea 1: Documentation Overhaul - Updating Overview, Tutorial and References Sections**
+
+Description:
+
+- The objective of this project is to update the documentation for our smart legal contract technology stack by removing mentions of deprecated components such as Ergo, Cicero, and associated tools. Additionally, the project involves adding mentions of new tools like template-engine, markdown-transform, and template-playground where applicable. 
+
+- Update the Overview and Reference sections. Reference section will be auto-generated from code comments using tools like js-doc and ts-doc, with candidates required to supplement additional details if necessary. This effort aims to ensure that our documentation accurately reflects the current state of our technology stack.
+
+- Additionally, redesign the tutorials section to create a structured learning pathway for beginners, while also collaborating with maintainers and the Technical Steering Committee (TSC) to design a comprehensive learning pathway. 
+
+Scope:
+
+- Review existing documentation to identify mentions of deprecated components (Ergo, Cicero, etc.).
+
+- Remove deprecated mentions and update documentation to reflect the removal of these components.
+
+- Utilize tools like js-doc and ts-doc to auto-generate mentions from code comments.
+
+- Add mentions of new tools such as template-engine, markdown-transform, and template-playground where applicable.
+
+- Update the overview section of the documentation to reflect the changes in the technology stack.
+
+- Update the mentions throughout the documentation with the revised information.
+
+- Collaborate with maintainers and the TSC to design a structured learning pathway for beginners within the tutorials section.
+
+- Develop beginner-friendly tutorials that cover fundamental concepts and features of the Accord Project Stack, providing hands-on learning experiences.
+
+- Implement interactive elements, such as code snippets and exercises, to enhance the learning experience for beginners.
+
+- Collaborate with development teams to ensure accuracy and alignment of documentation with the updated technology stack.
+
+- Solicit feedback from users and iterate on documentation improvements.
+
+Must Have:
+
+- Ability to interpret and supplement code comments for documentation purposes
+
+- Attention to detail in tracking and updating mentions
+
+- Technical writing skills, with the ability to explain complex concepts in a beginner-friendly manner
+
+- Experience in creating tutorials and instructional content
+
+- Familiarity with JavaScript, TypeScript and Schema languages like JSON etc.
+
+Nice To Have:
+
+- Familiarity with code documentation tools (e.g., js-doc, ts-doc, Docusaurus)
+
+- Familiarity with Accord Project Stack.
+
+- Familiarity with Model Driven Development
+
+Measuring Success:
+
+- A poll would be conducted by the TSC within the community which should have a positive result about the changes to the new documentation.
+
+- We should have 0 broken links.
+
+- References for all the old and new packages are updated and merged.
+
+- Increase in the weekly downloads for the Accord Project Template-Engine package.
+
+
+## Timeline
+
+|                |                                                                                                                                                                                |
+| :------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+|    **Month**   |                                                                                **Action Items**                                                                                |
+|    May   | Technical writer orientation, introduction with the community, maintainers and the TSC.Onboarding regarding Accord Project and reviewing existing state of the documentation.  |
+| June - October |                We would like to work with the Technical Guide to implement the Documentation changes.Constant feedback, improvements and evaluation every month.               |
+|    November    |                                                                 Project completion, case study, and evaluation                                                                 |
+
+## Application
+
+- Applications for Technical Writer open till 20th April 2024
+- We’ll announce the selected candidate on 1st May 2024
+- Please fill this Application Form.
+
+## GSoD Admin/POC
+
+## Budget
+
+|                            |            | 
+| :------------------------: | :--------: | 
+|       **Budget item**      | **Amount** |
+|      Technical writer      | $14,250.00 |
+| Swags for technical writer |    $250    |
+
