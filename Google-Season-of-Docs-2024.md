@@ -95,7 +95,7 @@ Measuring Success:
 | June - October      |                We would like to work with the Technical Guide to implement the Documentation changes.Constant feedback, improvements and evaluation every month.               |
 |    November         |                                                                 Project completion, case study, and evaluation                                                                 |
 
-## Application
+## Apply as a Technical Writer
 
 - Applications for Technical Writer open till 20th April 2024
 - We’ll announce the selected candidate on 1st May 2024
