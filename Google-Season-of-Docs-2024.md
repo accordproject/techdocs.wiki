@@ -124,3 +124,8 @@ Join the Accord Project Technology Working Group [Discord server](https://discor
 | Swags for technical writer | $250       |   Swags cost + priniting + shipping                           |
 | Total                      | $14,750    |                                                               |
 
+## Additional information
+
+- **Previous experience with technical writers or documentation: ** The Accord Project hosts its existing documentation at [docs.accordproject.org]() and [concerto.accordproject.org](). This documentation is produced by maintainers and community members.
+
+- **Previous participation in Google Season of Docs, Google Summer of Code or others: ** The Accord Project was accepted to the Google Summer of Code programme in 2020, 2021 & 2024. The Accord Project administered a self-funded internship programme for 3 students in 2022. Details of previous programmes are listed on the news section of our website, https://accordproject.org/news
