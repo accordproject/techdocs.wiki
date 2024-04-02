@@ -8,24 +8,28 @@ Accord Project participated in Google Summer of Code (GSoC) in [2020](https://su
 
 ## Changes to Accord Project Docs<a id="changes-to-accord-project-docs"></a>
 
-As part of our organization's evolution, we no longer maintain Ergo, Cicero, and the associated Template Studio and Library as components of our technology stack for creating smart legal contracts. Consequently, our documentation will undergo updates to reflect these changes. You can read more about our future strategy in this proposed [White-Paper](https://docs.google.com/document/d/1IUsWli1aio5_FhGZMafYrDtrVvCni_RJbCB9S5yzOCA/edit#heading=h.6lydv5mkkyz5).
+The Accord Project has pivoted its solutions to use general-purpose programming languages over its historical use of a custom Domain Specific Language (Ergo), and the Cicero Templating System. The marketing site, and documentation site still prominently feature Ergo and Cicero and are a source of confusion for new community members. You can read more about our future strategy in this proposed [White-Paper](https://docs.google.com/document/d/1IUsWli1aio5_FhGZMafYrDtrVvCni_RJbCB9S5yzOCA/edit#heading=h.6lydv5mkkyz5).
 
-As a part of the overhaul, we'll be removing references to the packages, tools, and libraries that we no longer maintain, and updating the documentation to incorporate a new framework. This framework will focus on providing comprehensive tutorials, how-to guides, references, and discussions to support users in navigating our revised technology stack effectively.
+As a part of the overhaul, we'll be removing references to the packages, tools, and libraries that we no longer maintain, and updating the documentation to incorporate the new framework. 
 
 For prospective technical writers participating in Google Season of Docs, this presents an opportunity to contribute to the documentation overhaul. You'll have the chance to help us streamline and update our documentation to align with our revised technology stack and ensure that our users have access to accurate and up-to-date information as they navigate our platform.
 
 
-## Project Ideas<a id="project-ideas"></a>
+## Project Description<a id="project-ideas"></a>
 
-**Project Idea 1: Documentation Overhaul - Updating Overview, Tutorial and References Sections**
+**Documentation Overhaul - Updating Overview, Tutorial and References Sections**
 
-Description:
+- Restructure the content of the documentation site so that is reflects the new strategy for general purpose programming languages in Smart Legal Contract Templates as defined in the recent AP whitepaper ([An Introduction to Computable Contracts](https://docs.google.com/document/d/1IUsWli1aio5_FhGZMafYrDtrVvCni_RJbCB9S5yzOCA/edit#heading=h.2oamuio1ivjm)). 
 
-- The objective of this project is to update the documentation for our smart legal contract technology stack by removing mentions of deprecated components such as Ergo, Cicero, and associated tools. Additionally, the project involves adding mentions of new tools like template-engine, markdown-transform, and template-playground where applicable. 
+- Removing mentions of deprecated components such as Ergo, Cicero, and associated tools from the documentation, and websites. Additionally, the project involves describing new tools like template-engine, markdown-transform, and template-playground where applicable. 
 
 - Update the Overview and Reference sections. Reference section will be auto-generated from code comments using tools like js-doc and ts-doc, with candidates required to supplement additional details if necessary. This effort aims to ensure that our documentation accurately reflects the current state of our technology stack.
 
 - Additionally, redesign the tutorials section to create a structured learning pathway for beginners, while also collaborating with maintainers and the Technical Steering Committee (TSC) to design a comprehensive learning pathway.
+
+- Add two new working group pages to the Community Section of the marketing site for the Technical Steering Committee, and the NLP Working Group.
+
+- Describe a reference implementation for the new Smart Legal Contracts stack using input from the community
 
 - Develop an overall information architecture for Accord Project, including all channels and information assets: social media, video hosting, blog, technical documentation, tutorials, tool downloads and playground environments.
 
