@@ -25,7 +25,9 @@ Description:
 
 - Update the Overview and Reference sections. Reference section will be auto-generated from code comments using tools like js-doc and ts-doc, with candidates required to supplement additional details if necessary. This effort aims to ensure that our documentation accurately reflects the current state of our technology stack.
 
-- Additionally, redesign the tutorials section to create a structured learning pathway for beginners, while also collaborating with maintainers and the Technical Steering Committee (TSC) to design a comprehensive learning pathway. 
+- Additionally, redesign the tutorials section to create a structured learning pathway for beginners, while also collaborating with maintainers and the Technical Steering Committee (TSC) to design a comprehensive learning pathway.
+
+- Develop an overall information architecture for Accord Project, including all channels and information assets: social media, video hosting, blog, technical documentation, tutorials, tool downloads and playground environments.
 
 Scope:
 
@@ -50,6 +52,8 @@ Scope:
 - Collaborate with development teams to ensure accuracy and alignment of documentation with the updated technology stack.
 
 - Solicit feedback from users and iterate on documentation improvements.
+
+- Develop a template for Information Architecture, the template should help new documentation contributors classify new information that is to be added to the docs.
 
 Must Have:
 
