@@ -99,6 +99,11 @@ Measuring Success:
 
 ## GSoD Admin/POC
 
+Please reach out to us or route your queries to admin@accordproject.org
+Program Admin: @mttrbrts
+Volunteer: @sanketshevkar
+Join the Accord Project Technology Working Group [Discord server](https://discord.gg/Zm99SKhhtA) to get involved!
+
 ## Budget
 
 |                            |            |                                                               |
