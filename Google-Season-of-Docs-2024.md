@@ -8,7 +8,7 @@ Accord Project participated in Google Summer of Code (GSoC) in [2020](https://su
 
 ## Changes to Accord Project Docs<a id="changes-to-accord-project-docs"></a>
 
-The Accord Project has pivoted its solutions to use general-purpose programming languages over its historical use of a custom Domain Specific Language (Ergo), and the Cicero Templating System. The marketing site, and documentation site still prominently feature Ergo and Cicero and are a source of confusion for new community members. You can read more about our future strategy in this proposed [White-Paper](https://docs.google.com/document/d/1IUsWli1aio5_FhGZMafYrDtrVvCni_RJbCB9S5yzOCA/edit#heading=h.6lydv5mkkyz5).
+The Accord Project has pivoted its solutions to use general-purpose programming languages over its historical use of a custom Domain Specific Language (Ergo), and the Cicero Templating System. The marketing site, and documentation site still prominently feature Ergo and Cicero and are a source of confusion for new community members. You can read more about our future strategy in this [White-Paper](https://docs.google.com/document/d/1IUsWli1aio5_FhGZMafYrDtrVvCni_RJbCB9S5yzOCA/edit#heading=h.6lydv5mkkyz5).
 
 As a part of the overhaul, we'll be removing references to the packages, tools, and libraries that we no longer maintain, and updating the documentation to incorporate the new framework. 
 
