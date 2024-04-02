@@ -1,7 +1,10 @@
 ## Overview of Accord Project<a id="overview-of-accord-project"></a>
 
-Accord Project champions the importance of contract text alongside computer-code when automating contracts. This is often referred to as Computable Contracts or Smart Legal Contracts. The Accord Project is a non-profit, collaborative, initiative developing an ecosystem and open source tools for computational contracts. The community includes participants from law firms, technology companies, universities, government and private individuals. Today, the community maintains a technology neutral foundation for smart legal contracts, based on the union of legal text with a machine readable data model, and machine executable logic. This definition of a smart legal contract is recognized across the industry, including by statutory and standards bodies. Accord Project is a top-level Linux Foundation project.
+Accord Project champions the importance of contract text alongside computer-code when automating contracts. This is often referred to as Computable Contracts or Smart Legal Contracts. The Accord Project is a non-profit, collaborative, initiative developing an ecosystem and open source tools for computational contracts.
 
+The community includes participants from law firms, technology companies, universities, government and private individuals. Today, the community maintains a technology neutral foundation for smart legal contracts, based on the union of legal text with a machine readable data model, and machine executable logic. This definition of a smart legal contract is recognized across the industry, including by statutory and standards bodies. Accord Project is a top-level Linux Foundation project.
+
+Accord Project participated in Google Summer of Code (GSoC) in 2020 and 2021, helping students become familiar with contributing to open source software. In 2022, Accord Project hosted its own Accord Project Summer of Code (APSoC) for the same purpose. Each year, Accord Project chooses a few students to sponsor and guides them in completing projects that either expand or utilize AP technology. We’re underway with submission reviews from contributors for Google Summer of Code 2024.
 
 ## Changes to Accord Project Docs<a id="changes-to-accord-project-docs"></a>
 
@@ -81,12 +84,12 @@ Measuring Success:
 
 ## Timeline
 
-|                |                                                                                                                                                                                |
-| :------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-|    **Month**   |                                                                                **Action Items**                                                                                |
-|    May   | Technical writer orientation, introduction with the community, maintainers and the TSC.Onboarding regarding Accord Project and reviewing existing state of the documentation.  |
-| June - October |                We would like to work with the Technical Guide to implement the Documentation changes.Constant feedback, improvements and evaluation every month.               |
-|    November    |                                                                 Project completion, case study, and evaluation                                                                 |
+|                     |                                                                                                                                                                                |
+| :------------:      | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+|    **Month**        |                                                                                **Action Items**                                                                                |
+|    May              | Technical writer orientation, introduction with the community, maintainers and the TSC.Onboarding regarding Accord Project and reviewing existing state of the documentation.  |
+| June - October      |                We would like to work with the Technical Guide to implement the Documentation changes.Constant feedback, improvements and evaluation every month.               |
+|    November         |                                                                 Project completion, case study, and evaluation                                                                 |
 
 ## Application
 
@@ -98,9 +101,10 @@ Measuring Success:
 
 ## Budget
 
-|                            |            | 
-| :------------------------: | :--------: | 
-|       **Budget item**      | **Amount** |
-|      Technical writer      | $14,250.00 |
-| Swags for technical writer |    $250    |
+|                            |            |                                                               |
+| :------------------------: | :--------: |  :-------------------------------------------------------:    |
+|       **Budget item**      | **Amount** |    **Justification**                                          |
+|      Technical writer      | $14,500.00 |   (May 1st to November 22nd) 29 weeks x 25 hours/week x $20   |
+| Swags for technical writer | $250       |   Swags cost + priniting + shipping                           |
+| Total                      | $14,750    |                                                               |
 
