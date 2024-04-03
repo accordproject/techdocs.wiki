@@ -27,8 +27,6 @@ For prospective technical writers participating in Google Season of Docs, this p
 
 - Additionally, redesign the tutorials section to create a structured learning pathway for beginners, while also collaborating with maintainers and the Technical Steering Committee (TSC) to design a comprehensive learning pathway.
 
-- Add two new working group pages to the Community Section of the marketing site for the Technical Steering Committee, and the NLP Working Group.
-
 - Describe a reference implementation for the new Smart Legal Contracts stack using input from the community
 
 - Develop an overall information architecture for Accord Project, including all channels and information assets: social media, video hosting, blog, technical documentation, tutorials, tool downloads and playground environments.
