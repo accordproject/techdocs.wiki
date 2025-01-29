@@ -92,3 +92,12 @@ TBD
 
 #### Expected difficulty: 
 TBD
+
+
+## Possible Ideas to Add
+- DCS DSL (or YAML)
+- dotnet package changes
+- Incorporate AI Copilot w/ Template Playground
+- APAP
+- Migration to Jest
+- Make it easier to create templates or contracts from templates
