@@ -101,3 +101,5 @@ TBD
 - APAP
 - Migration to Jest
 - Make it easier to create templates or contracts from templates
+- NLP or Graph related
+- Testing for each codegen target. Compile code for each language we are generating.
