@@ -77,9 +77,8 @@ TBD
 
 
 ## Possible Ideas to Add
-**- DCS as YAML (could use an existing library, making it a small, or if custom yaml it could be medium/large - probably the latter so it's more user-friendly) (Sanket)**
-**- Incorporate AI Copilot w/ Template Playground (need 2 or 3 user stories). Make it easier to create templates or contracts from templates: upload file & run LLM to convert it into a cicero template (david) **
-**- APAP: REST API design & reference implementation, backend, NODE, REST (Dan, Niall)**
-**- Test refactoring: Migration to Jest (or other framework) & new concerto package for tests, machine code gen could help with this (Dan, Ertugrul)**
-**- Testing for each codegen target. Compile code for each language we are generating. Set of Docker images for each codegen target & run those tests within the right image. Skills: systems engineering, Docker, GH actions (Dan, Ertugrul)**
-**- Template Playground migration to Tailwind CSS**
+- Incorporate AI Copilot w/ Template Playground (need 2 or 3 user stories). Make it easier to create templates or contracts from templates: upload file & run LLM to convert it into a cicero template (david)
+- APAP: REST API design & reference implementation, backend, NODE, REST (Dan, Niall)
+- Test refactoring: Migration to Jest (or other framework) & new concerto package for tests, machine code gen could help with this (Dan, Ertugrul)
+- Testing for each codegen target. Compile code for each language we are generating. Set of Docker images for each codegen target & run those tests within the right image. Skills: systems engineering, Docker, GH actions (Dan, Ertugrul)
+- Template Playground migration to Tailwind CSS
