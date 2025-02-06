@@ -37,15 +37,55 @@ Sanket Shevkar
 #### Expected difficulty: 
 Medium
 
-## 3. TBD
+## 3. Accord Project Agreement Protocol
 
-TBD
+The Accord Project Agreement Protocol (APAP) defines the protocol used between a document generation engine or contract management platform and an agreement server that provides agreement features like template management, document generation, format conversion etc.
 
 #### Expected Outcomes:
+- TBD
+
+#### Skills required/preferred: 
+NodeJS, Typescript, Javascript, REST API design
+
+#### Possible Mentors: 
+Dan Selman, Niall Roche(?)
+
+#### Expected size of project:
+350 hours (large)
+
+#### Expected difficulty: 
 TBD
+
+## 4. Test Refactoring
+
+Our testing is in need of an overhaul! We'd like to migrate to a robust, proven testing framework like Jest and have a new dedicated concerto package used for testing. An AI tool may be useful in helping with the migration, so feel free to mention how AI could help you with this project!
+
+#### Expected Outcomes:
+- Migration to Jest (or other appropriate framework)
+- New concerto package for tests
 
 #### Skills required/preferred: 
 TBD
+
+#### Possible Mentors: 
+Dan Selman, Ertugrul Karademir
+
+#### Expected size of project:
+TBD
+
+#### Expected difficulty: 
+TBD
+
+## 5. Incorporating AI into Template Playground
+
+Our [Template Playground](https://playground.accordproject.org/) web application is used to help onboard users to our technologies. We'd love to make this even easier by adding AI features to make it easier to create, edit, and preview contract templates.
+
+#### Expected Outcomes:
+- Allow users to upload a file and we'd use AI to convert it to an Accord Project template
+- Possibly incorporate auto-complete suggestions when editing using the code editors built into the web app
+
+#### Skills required/preferred: 
+ReactJS, AI tooling
 
 #### Possible Mentors: 
 TBD
@@ -56,15 +96,37 @@ TBD
 #### Expected difficulty: 
 TBD
 
-## 4. TBD
+## 6. Testing for Code Generation targets
 
-TBD
+We have tools that allow users to generate code from their Concerto models, supporting [several languages](https://concerto.accordproject.org/docs/category/code-generation). We like to introduce a way of testing this code generation that compiles code for each language we are generating.
 
 #### Expected Outcomes:
-TBD
+- Set of Docker images for each code generation target
+- Run code gen tests within the correct image using GitHub actions
 
 #### Skills required/preferred: 
+Systems engineering, Docker, GitHub actions
+
+#### Possible Mentors: 
+Dan Selman, Ertugrul Karademir
+
+#### Expected size of project:
 TBD
+
+#### Expected difficulty: 
+TBD
+
+## 7. Migration of Template Playground to use Tailwind CSS
+
+As mentioned previously, our [Template Playground](https://playground.accordproject.org/) web application is used to help onboard users to our technologies. By using a popular, well-maintained CSS framework like Tailwind, we could improve performance and code maintainability.
+
+#### Expected Outcomes:
+- Template Playground updated to use Tailwind CSS
+- Existing UI tests updated
+- Possibly other UI changes to make user experience better, more performant, and/or optimized for multiple screen sizes
+
+#### Skills required/preferred: 
+ReactJS, Tailwind CSS
 
 #### Possible Mentors: 
 TBD
@@ -74,11 +136,3 @@ TBD
 
 #### Expected difficulty: 
 TBD
-
-
-## Possible Ideas to Add
-- Incorporate AI Copilot w/ Template Playground (need 2 or 3 user stories). Make it easier to create templates or contracts from templates: upload file & run LLM to convert it into a cicero template (david)
-- APAP: REST API design & reference implementation, backend, NODE, REST (Dan, Niall)
-- Test refactoring: Migration to Jest (or other framework) & new concerto package for tests, machine code gen could help with this (Dan, Ertugrul)
-- Testing for each codegen target. Compile code for each language we are generating. Set of Docker images for each codegen target & run those tests within the right image. Skills: systems engineering, Docker, GH actions (Dan, Ertugrul)
-- Template Playground migration to Tailwind CSS
