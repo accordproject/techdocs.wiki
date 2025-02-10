@@ -24,7 +24,7 @@ Jamie Shorten, Sanket Shevkar
 #### Expected difficulty: 
 Medium
 
-## 2. DCS JSON-YAML-JSON Convertor
+## 2. Decorator Command Set JSON<->YAML Convertor
 
 Design and implement a convertor that would convert Decorator Command Sets JSON Objects to a much more human readable YAML format and vice-versa. Currently DCS JSON objects are very verbose to read, write and edit. With the new custom YAML format we aim to make DCS objects much more easier to read, write and edit.
 
