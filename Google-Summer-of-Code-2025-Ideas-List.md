@@ -48,10 +48,12 @@ Medium
 
 ## 3. Accord Project Agreement Protocol
 
-The Accord Project Agreement Protocol (APAP) defines the protocol used between a document generation engine or contract management platform and an agreement server that provides agreement features like template management, document generation, format conversion etc.
+The [Accord Project Agreement Protocol](https://github.com/accordproject/apap) (APAP) defines the protocol used between a document generation engine or contract management platform and an agreement server that provides agreement features like template management, document generation, format conversion etc.
 
 #### Expected Outcomes:
-- TBD
+- Updated Open API specification
+- Updated reference implementation for the specification
+- Address (some of) open issues
 
 #### Skills required/preferred: 
 NodeJS, Typescript, Javascript, REST API design
@@ -63,7 +65,7 @@ Dan Selman, Niall Roche(?)
 350 hours (large)
 
 #### Expected difficulty: 
-TBD
+Medium
 
 ## 4. Test Refactoring
 
@@ -71,10 +73,13 @@ Our testing is in need of an overhaul! We'd like to migrate to a robust, proven 
 
 #### Expected Outcomes:
 - Migration to Jest (or other appropriate framework)
-- New concerto package for tests
+- New concerto package for tests, focused on conformance
+- Build a set of tests for the [Concerto validation rules](https://github.com/accordproject/concerto/issues/819)
 
 #### Skills required/preferred: 
-TBD
+- Node / Javascript
+- Unit testing (Mocha / Jest for example)
+- Behaviour driven testing (optional, Cucumber, for example)
 
 #### Possible Mentors: 
 Dan Selman, Ertugrul Karademir
