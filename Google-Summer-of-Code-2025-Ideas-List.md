@@ -2,7 +2,6 @@
 
 Write a linter in TypeScript for Concerto Source files. It should make use of existing functionality to validate the Concerto DSL syntax and JSON AST of Concerto model against a set of rules. Rules should be defined in Typescript and which rules are run should be configurable. You may be able to make use of a tool like [Spectral](https://github.com/stoplightio/spectral) as the framework for defining our own rules over the Concerto AST (JSON).
 
-
 #### Expected Outcomes:
 A tool that allow users to:
 * Specify the naming of declarations. E.g. all names of scalars should be in camel case.
@@ -12,7 +11,6 @@ A tool that allow users to:
 * Enforce the use of @Term decorators on all declarations and properties e.t.c
 * All concepts in a namespace should extend a given concept
 * All concepts in a namespace must have unique names across multiple namespaces
-
 
 #### Skills required/preferred: 
 Algorithms, Functional programming, Back end development, NodeJS, TypeScript
@@ -85,7 +83,7 @@ Our specification conformance testing is in need of an overhaul! We'd like to mi
 Dan Selman, Ertugrul Karademir
 
 #### Expected size of project:
-Medium
+175 hours (medium)
 
 #### Expected difficulty: 
 Medium
@@ -102,17 +100,17 @@ Our [Template Playground](https://playground.accordproject.org/) web application
 ReactJS, AI tooling
 
 #### Possible Mentors: 
-TBD
+Diana Lease, TBD
 
 #### Expected size of project:
-Large
+350 hours (large)
 
 #### Expected difficulty: 
 Medium
 
 ## 6. Testing for Code Generation targets
 
-We have tools that allow users to generate code from their Concerto models, supporting [several languages](https://concerto.accordproject.org/docs/category/code-generation). We like to introduce a way of testing this code generation that compiles code for each language we are generating.
+We have tools that allow users to generate code from their Concerto models, supporting [several languages](https://concerto.accordproject.org/docs/category/code-generation). We would like to introduce a way of testing this code generation that compiles code for each language we are generating.
 
 #### Expected Outcomes:
 - Set of Docker images for each code generation target
@@ -127,7 +125,7 @@ We have tools that allow users to generate code from their Concerto models, supp
 Dan Selman, Ertugrul Karademir
 
 #### Expected size of project:
-Medium
+175 hours (medium)
 
 #### Expected difficulty: 
 Medium
@@ -145,10 +143,10 @@ As mentioned previously, our [Template Playground](https://playground.accordproj
 ReactJS, Tailwind CSS
 
 #### Possible Mentors: 
-TBD
+Diana Lease, TBD
 
 #### Expected size of project:
-TBD
+175 hours (medium) - 350 hours (large)
 
 #### Expected difficulty: 
-TBD
+Medium
