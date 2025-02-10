@@ -85,14 +85,14 @@ Our testing is in need of an overhaul! We'd like to migrate to a robust, proven 
 Dan Selman, Ertugrul Karademir
 
 #### Expected size of project:
-TBD
+Medium
 
 #### Expected difficulty: 
-TBD
+Medium
 
 ## 5. Incorporating AI into Template Playground
 
-Our [Template Playground](https://playground.accordproject.org/) web application is used to help onboard users to our technologies. We'd love to make this even easier by adding AI features to make it easier to create, edit, and preview contract templates.
+Our [Template Playground](https://playground.accordproject.org/) web application is used to help onboard users to our technologies. We'd love to make this even easier by adding AI features to make it easier to create, edit, and preview contract templates. This project will build upon the work that was [carried out last year](https://accordproject.org/news/gsoc-2024-model-creation-ai-assistant-co-pilot/) in the context of VS Code.
 
 #### Expected Outcomes:
 - Allow users to upload a file and we'd use AI to convert it to an Accord Project template
@@ -105,10 +105,10 @@ ReactJS, AI tooling
 TBD
 
 #### Expected size of project:
-TBD
+Large
 
 #### Expected difficulty: 
-TBD
+Medium
 
 ## 6. Testing for Code Generation targets
 
@@ -116,19 +116,21 @@ We have tools that allow users to generate code from their Concerto models, supp
 
 #### Expected Outcomes:
 - Set of Docker images for each code generation target
-- Run code gen tests within the correct image using GitHub actions
+- Run code gen tests within the correct image using GitHub actions, for example, generate Java code and then compile and run it using `javac` to ensure the generated code is correct
 
 #### Skills required/preferred: 
-Systems engineering, Docker, GitHub actions
+- Systems engineering
+- Docker, Docker compose
+- GitHub actions
 
 #### Possible Mentors: 
 Dan Selman, Ertugrul Karademir
 
 #### Expected size of project:
-TBD
+Medium
 
 #### Expected difficulty: 
-TBD
+Medium
 
 ## 7. Migration of Template Playground to use Tailwind CSS
 
