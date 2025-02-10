@@ -67,9 +67,9 @@ Dan Selman, Niall Roche(?)
 #### Expected difficulty: 
 Medium
 
-## 4. Test Refactoring
+## 4. Specification Conformance Tests
 
-Our testing is in need of an overhaul! We'd like to migrate to a robust, proven testing framework like Jest and have a new dedicated concerto package used for testing. An AI tool may be useful in helping with the migration, so feel free to mention how AI could help you with this project!
+Our specification conformance testing is in need of an overhaul! We'd like to migrate to a robust, proven testing framework like Jest and have a new dedicated concerto package used for Concerto conformance testing. An AI tool may be useful in helping with the migration, so feel free to mention how AI could help you with this project! The goal is to have a set of tests that can be run against any Concerto implementation to assess whether it is conformant with the specification.
 
 #### Expected Outcomes:
 - Migration to Jest (or other appropriate framework)
