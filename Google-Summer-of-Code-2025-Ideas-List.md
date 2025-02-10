@@ -57,7 +57,7 @@ The [Accord Project Agreement Protocol](https://github.com/accordproject/apap) (
 NodeJS, Typescript, Javascript, REST API design
 
 #### Possible Mentors: 
-Dan Selman, Niall Roche(?)
+Dan Selman, Niall Roche
 
 #### Expected size of project:
 350 hours (large)
@@ -100,7 +100,7 @@ Our [Template Playground](https://playground.accordproject.org/) web application
 ReactJS, AI tooling
 
 #### Possible Mentors: 
-Diana Lease, TBD
+Diana Lease
 
 #### Expected size of project:
 350 hours (large)
@@ -108,7 +108,7 @@ Diana Lease, TBD
 #### Expected difficulty: 
 Medium
 
-## 6. Testing for Code Generation targets
+## 6. Testing for Code Generation Targets
 
 We have tools that allow users to generate code from their Concerto models, supporting [several languages](https://concerto.accordproject.org/docs/category/code-generation). We would like to introduce a way of testing this code generation that compiles code for each language we are generating.
 
@@ -143,7 +143,7 @@ As mentioned previously, our [Template Playground](https://playground.accordproj
 ReactJS, Tailwind CSS
 
 #### Possible Mentors: 
-Diana Lease, TBD
+Diana Lease
 
 #### Expected size of project:
 175 hours (medium) - 350 hours (large)
