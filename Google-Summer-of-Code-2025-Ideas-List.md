@@ -67,10 +67,10 @@ Medium
 
 ## 4. Specification Conformance Tests
 
-Our specification conformance testing is in need of an overhaul! We'd like to migrate to a robust, proven testing framework like Jest and have a new dedicated concerto package used for Concerto conformance testing. An AI tool may be useful in helping with the migration, so feel free to mention how AI could help you with this project! The goal is to have a set of tests that can be run against any Concerto implementation to assess whether it is conformant with the specification.
+Our specification conformance testing is in need of an overhaul! We'd like to migrate to a robust, proven testing framework like [Vitest](https://vitest.dev/guide/comparisons.html) which would support ESM, and be performant and have a new dedicated concerto package used for Concerto conformance testing. An AI tool may be useful in helping with the migration, so feel free to mention how AI could help you with this project! The goal is to have a set of tests that can be run against any Concerto implementation to assess whether it is conformant with the specification.
 
 #### Expected Outcomes:
-- Migration to Jest (or other appropriate framework)
+- Migration to Vitest (or other appropriate framework)
 - New concerto package for tests, focused on conformance
 - Build a set of tests for the [Concerto validation rules](https://github.com/accordproject/concerto/issues/819)
 
@@ -117,7 +117,7 @@ We have tools that allow users to generate code from their Concerto models, supp
 - Run code gen tests within the correct image using GitHub actions, for example, generate Java code and then compile and run it using `javac` to ensure the generated code is correct
 
 #### Skills required/preferred: 
-- Systems engineering
+- Systems engineering, CI/CD
 - Docker, Docker compose
 - GitHub actions
 
