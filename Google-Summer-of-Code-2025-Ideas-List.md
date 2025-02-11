@@ -71,6 +71,7 @@ Our specification conformance testing is in need of an overhaul! We'd like to mi
 
 #### Expected Outcomes:
 - Migration to Vitest (or other appropriate framework)
+- Consolidation of testing methodology and tooling
 - New concerto package for tests, focused on conformance
 - Build a set of tests for the [Concerto validation rules](https://github.com/accordproject/concerto/issues/819)
 
