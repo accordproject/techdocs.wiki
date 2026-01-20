@@ -55,7 +55,7 @@ A tool that allow users to:
 * Test execution of templates within Playground, submitting requests and seeing responses, state updates and emitted events
 
 #### Skills required/preferred: 
-Web development, TypeScript, d3, React Flow, Blockly, or similar graphical frameworks
+Web development, TypeScript
 
 #### Possible Mentors: 
 Dan Selman
