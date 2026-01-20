@@ -87,3 +87,21 @@ xx hours (large)
 
 #### Expected difficulty: 
 Medium
+
+## 5. Create a new Concerto runtime for multi platform deployment 
+
+Current Concerto runtime is based in JavaScript. It can run in browser and outside the browser via NodeJS. However getting it run as part of a codebase written in a different language, like C# is very hard. This project aims to port the Concerto runtime to Rust language. Using the flexibility of the LLVM, this port will allow us to embed the runtime to various environments. Moreover, moving the execution out of JS event-loop and garbage collection, we accelerate the slowest parts of the runtime.
+
+#### Expected outcomes:
+* Port validation logic to Rust runtime.
+* Update and extend the previous year’s GSoC project, concerto-conformance repository to validate the port.
+* Publish necessary packages to Cargo.
+#### Strach goals:
+* Replace the validation logic in the JS runtime with the Rust code compiled to WASM.
+* Extend the port to utility parts of the runtime.
+#### Mentors:
+Ertugrul Karademir
+#### Size:
+Long
+#### Difficulty:
+Hard
