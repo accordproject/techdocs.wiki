@@ -45,28 +45,7 @@ xx hours (large)
 #### Expected difficulty: 
 Medium
 
-## 3. Concerto Web Editor
-
-Create a graphical web editor for Concerto files. It can take inspiration from a traditional UML-like editor, or a Blockly-like editor, or something else. It should support the full Concerto metamodel.
-
-#### Expected Outcomes:
-A tool that allow users to:
-* Open and edit a Concerto model on a web page
-* Integration into Template Playground
-
-#### Skills required/preferred: 
-Web development, TypeScript, d3, React Flow, Blockly, or similar graphical frameworks
-
-#### Possible Mentors: 
-Dan Selman
-
-#### Expected size of project:
-xx hours (large)
-
-#### Expected difficulty: 
-Medium
-
-## 4. Template Logic Support for Playground
+## 3. Template Logic Support for Playground
 
 Extend Template Playground to support Templates with TypeScript logic.
 
@@ -87,7 +66,7 @@ xx hours (large)
 #### Expected difficulty: 
 Medium
 
-## 5. APAP and MCP Server
+## 4. APAP and MCP Server
 
 Extend and harden the APAP and MCP servers, exposing template operations to MCP clients like ChatGPT, Claude etc.
 
