@@ -23,3 +23,88 @@ Jamie Shorten, Sanket Shevkar
 
 #### Expected difficulty: 
 Medium
+
+## 2. Concerto Web Editor
+
+Create a graphical web editor for Concerto files. It can take inspiration from a traditional UML-like editor or a Blockly-like editor or something else.
+
+#### Expected Outcomes:
+A tool that allow users to:
+* Open and edit a Concerto model on a web page
+* Integration into Template Playground
+
+#### Skills required/preferred: 
+Web development, TypeScript, d3, React Flow, Blockly, or similar graphical frameworks
+
+#### Possible Mentors: 
+Dan Selman
+
+#### Expected size of project:
+xx hours (large)
+
+#### Expected difficulty: 
+Medium
+
+## 3. Concerto Web Editor
+
+Create a graphical web editor for Concerto files. It can take inspiration from a traditional UML-like editor, or a Blockly-like editor, or something else. It should support the full Concerto metamodel.
+
+#### Expected Outcomes:
+A tool that allow users to:
+* Open and edit a Concerto model on a web page
+* Integration into Template Playground
+
+#### Skills required/preferred: 
+Web development, TypeScript, d3, React Flow, Blockly, or similar graphical frameworks
+
+#### Possible Mentors: 
+Dan Selman
+
+#### Expected size of project:
+xx hours (large)
+
+#### Expected difficulty: 
+Medium
+
+## 4. Template Logic Support for Playground
+
+Extend Template Playground to support Templates with TypeScript logic.
+
+#### Expected Outcomes:
+A tool that allow users to:
+* Open and edit templates that contain Template Logic in Template Playground
+* Test execution of templates within Playground, submitting requests and seeing responses, state updates and emitted events
+
+#### Skills required/preferred: 
+Web development, TypeScript, d3, React Flow, Blockly, or similar graphical frameworks
+
+#### Possible Mentors: 
+Dan Selman
+
+#### Expected size of project:
+xx hours (large)
+
+#### Expected difficulty: 
+Medium
+
+## 5. APAP and MCP Server
+
+Extend and harden the APAP and MCP servers, exposing template operations to MCP clients like ChatGPT, Claude etc.
+
+#### Expected Outcomes:
+Improve the testing, quality and functionality of APAP/MCP servers:
+* System tests
+* Documentation and tutorials for using APAP/MCP with the major MCP clients
+* Functional extensions and developer experience improvements
+
+#### Skills required/preferred: 
+Backend development: TypeScript, Postgres, MCP
+
+#### Possible Mentors: 
+Dan Selman
+
+#### Expected size of project:
+xx hours (large)
+
+#### Expected difficulty: 
+Medium
