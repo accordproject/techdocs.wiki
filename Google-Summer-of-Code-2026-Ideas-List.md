@@ -98,7 +98,7 @@ Current Concerto runtime is based in JavaScript. It can run in browser and outsi
 * Port validation logic to Rust runtime.
 * Update and extend the previous year’s GSoC project, concerto-conformance repository to validate the port.
 * Publish necessary packages to Cargo.
-#### Strach goals:
+#### Stretch goals:
 * Replace the validation logic in the JS runtime with the Rust code compiled to WASM.
 * Extend the port to utility parts of the runtime.
 #### Mentors:
