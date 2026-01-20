@@ -49,6 +49,8 @@ Medium
 
 Extend Template Playground to support Templates with TypeScript logic.
 
+Related: https://github.com/accordproject/techdocs/issues/479
+
 #### Expected Outcomes:
 A tool that allow users to:
 * Open and edit templates that contain Template Logic in Template Playground
