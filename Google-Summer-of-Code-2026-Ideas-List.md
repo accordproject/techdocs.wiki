@@ -107,3 +107,7 @@ Ertugrul Karademir
 Long
 #### Difficulty:
 Hard
+
+
+### Other possibilities
+- Template signing in template-engine
