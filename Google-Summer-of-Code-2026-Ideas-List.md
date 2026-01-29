@@ -114,3 +114,28 @@ Risky/Exploratory
 
 #### Difficulty:
 Medium
+
+## 6. Testing for Code Generation Targets
+
+We have tools that allow users to generate code from their Concerto models, supporting [several languages](https://concerto.accordproject.org/docs/category/code-generation). We would like to introduce a way of testing this code generation that compiles code for each language we are generating.
+
+#### Expected Outcomes:
+- Set of Docker images for each code generation target
+- Run code gen tests within the correct image using GitHub actions, for example, generate Java code and then compile and run it using `javac` to ensure the generated code is correct
+
+#### Skills required/preferred: 
+- Systems engineering, CI/CD
+- Docker, Docker compose
+- GitHub actions
+
+#### Possible Mentors: 
+
+
+#### Expected size of project:
+90hrs / 8 weeks
+
+#### Category
+Infrastructure/Automation
+
+#### Expected difficulty: 
+Medium
