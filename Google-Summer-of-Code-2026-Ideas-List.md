@@ -16,6 +16,10 @@ Dan Selman
 #### Expected size of project:
 175hrs / 12 weeks
 
+
+#### Category
+Core development
+
 #### Expected difficulty: 
 Medium
 
@@ -36,6 +40,9 @@ Dan Selman
 
 #### Expected size of project:
 175hrs / 12 weeks
+
+#### Category
+Core development
 
 #### Expected difficulty: 
 Medium
@@ -58,6 +65,9 @@ Dan Selman
 
 #### Expected size of project:
 175hrs / 12 weeks
+
+#### Category
+Core development
 
 #### Expected difficulty: 
 Medium
