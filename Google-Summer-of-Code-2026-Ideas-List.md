@@ -23,9 +23,11 @@ Risky/Exploratory
 #### Difficulty:
 Medium
 
-## 2. Concerto Web Editor
+## 2. Concerto Graphical Editor
 
-Create a graphical web editor for Concerto files. It can take inspiration from a traditional UML-like editor or a Blockly-like editor or something else.
+Building data models (or schemas) in Concerto is limited today to writing code in a text editor, or using an API. This project aims to create a graphical web editor for Concerto files. This is expected to make it easier to explain the meaning of a data model without teaching syntax. The editor can take inspiration from a traditional UML-like editor or a Blockly-like editor or something else. For reference, see [this project](https://github.com/accordproject/web-components/tree/main/packages/ui-concerto) which creates web forms from a Concerto schema.
+
+Consider how this editor would be used to describe the data in agreements document or clauses and their templates as well as other non-legal entities. Scope your solution to include basic type composition, and enumerations, but also consider how to represent more advanced modeling capabilities such as inheritance, abstract types, relationships, arrays and maps.
 
 #### Expected Outcomes:
 A tool that allow users to:
