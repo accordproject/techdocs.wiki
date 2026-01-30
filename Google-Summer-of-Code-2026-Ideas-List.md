@@ -101,16 +101,20 @@ Medium
 
 ## 5. Create a new Concerto runtime for multi platform deployment
 
-Current Concerto runtime is based in JavaScript. It can run in browser and outside the browser via NodeJS. However getting it run as part of a codebase written in a different language, like C# is very hard. This project aims to port the Concerto runtime to Rust language. Using the flexibility of the LLVM, this port will allow us to embed the runtime to various environments. Moreover, moving the execution out of JS event-loop and garbage collection, we accelerate the slowest parts of the runtime.
+Current Concerto runtime is based in JavaScript. It can run in browser, and also outside the browser via NodeJS. However, integrating this runtime or components of the runtime in other languages, like C# is extremely hard. Usually requires [shimming a JS runtime](https://github.com/accordproject/concerto-dotnet/blob/dbb445959a8300a09b43de283b2e10a216b9fd1c/AccordProject.Concerto.Validate/Validator.cs#L18).
+
+The aim of this project is to port the JavaScript runtime to a language that can be used directly or can produce artefacts suitable for integration to other languages. Rust, with its wide range of compilation targets, as well as ability to use C ABI is a perfect candidate for such task. On top of all that, having a formally provable memory safety as part of the language will add extra security on the runtime.
+
+This is a good project if you want to try your hand in secure-first code with interoperability in mind. 
 
 #### Expected outcomes:
-* Port validation logic to Rust runtime.
-* Update and extend the previous year’s GSoC project, concerto-conformance repository to validate the port.
-* Publish necessary packages to Cargo.
+* Port runtime validation logic to Rust. We have a proof of concept structural validation already ([concerto-validate-rs](https://github.com/accordproject/concerto-validate-rs)), and another PoC for Rust model manager ([concerto-rust](https://github.com/accordproject/concerto-rust))
+* Update and extend the previous year’s GSoC project, [concerto-conformance](https://github.com/accordproject/concerto-conformance/tree/main) repository to validate the port. We have the [Cucumber support files](https://github.com/accordproject/concerto-conformance/tree/main/semantic/features/support/rust) for Rust in place.
+* Integrate validation runtime to existing JS runtime using WASM.
 
 #### Stretch goals:
-* Replace the validation logic in the JS runtime with the Rust code compiled to WASM.
-* Extend the port to utility parts of the runtime.
+* Create a complete runtime in Rust.
+* Publish relevant packages to Cargo.
 
 #### Skills required/preferred: 
 Backend development: Rust, Typescript
@@ -129,11 +133,11 @@ Hard
 
 ## 6. Testing for Code Generation Targets
 
-We have tools that allow users to generate code from their Concerto models, supporting [several languages](https://concerto.accordproject.org/docs/category/code-generation). We would like to introduce a way of testing this code generation that compiles code for each language we are generating.
+We have tools that allow users to generate code from their Concerto models, supporting [several languages](https://concerto.accordproject.org/docs/category/code-generation). We would like to introduce a way of testing the correctness of the code generation that compiles code for each language we are generating.
 
 #### Expected Outcomes:
 - Set of Docker images for each code generation target
-- Run code gen tests within the correct image using GitHub actions, for example, generate Java code and then compile and run it using `javac` to ensure the generated code is correct
+- Run code gen tests within the correct image using GitHub actions, for example, generate Java code that imports the codegen artifacts, and then compile and run it using `javac` to ensure the generated code is correct
 
 #### Skills required/preferred: 
 - Systems engineering, CI/CD
