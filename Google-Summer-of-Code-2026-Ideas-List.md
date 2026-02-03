@@ -52,7 +52,7 @@ Medium
 
 ## 3. Template Logic Support for Playground
 
-Extend Template Playground to support Templates with TypeScript logic. Currently, Template Playground supports merging the agreement data modelled using Concerto with TemplateMark templates to generate AgreementMark output document. In the project, the expectation is to build support to trigger contract logic implemented in Typescript. This [text](https://github.com/accordproject/demo-template) consists of an example of an Accord Project template with logic.
+Extend Template Playground to support Templates with TypeScript logic. Currently, Template Playground supports merging the agreement data modelled using Concerto with TemplateMark templates to generate AgreementMark output document. In the project, the expectation is to build support to trigger contract logic implemented in Typescript. This [repo](https://github.com/accordproject/demo-template) consists of an example of an Accord Project template with logic.
 
 #### Expected Outcomes:
 A tool that allow users to:
