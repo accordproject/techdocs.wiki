@@ -76,7 +76,7 @@ Medium
 
 ## 4. APAP and MCP Server
 
-Extend and harden the APAP and MCP servers, exposing template operations to MCP clients like ChatGPT, Claude etc.
+Extend and harden the APAP and MCP servers, exposing template operations to MCP clients like ChatGPT, Claude etc. Refer to the experimental MCP support to the APAP server that's being already [implemented](https://github.com/accordproject/apap/tree/main/server#model-context-protocol-mcp-support-experimental).
 
 #### Expected Outcomes:
 Improve the testing, quality and functionality of APAP/MCP servers:
