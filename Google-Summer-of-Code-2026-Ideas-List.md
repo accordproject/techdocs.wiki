@@ -63,7 +63,7 @@ A tool that allow users to:
 Web development, TypeScript
 
 #### Possible Mentors: 
-Dan Selman
+Dan Selman, Sanket Shevkar
 
 #### Expected size of project:
 175hrs / 12 weeks
