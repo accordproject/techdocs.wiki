@@ -155,3 +155,27 @@ Infrastructure/Automation
 
 #### Expected difficulty: 
 Medium
+
+## 7. LLM Based Template Logic Executor
+
+Implement a generic / general purpose template logic executor using an LLM for reasoning. The input to the executor are requests/transaction that represent real-world contract events (modelled Concerto types, with instances as JSON data) and the output from the executor are state changes, response JSON objects and event JSON objects. The generic executor would take the contract text, the current state of the contract and the incoming request and evaluate the logic of the contract using an LLM to produce output objects and new state.
+
+#### Expected Outcomes:
+- A generic executor implemented in TypeScript/JS which delegates to a reasoning LLM and can be associated with an Accord Project template that does not have an explicit TypeScript logic file. It should be integrated into the trigger and init functionality in the [TemplateArchiveProcessor](https://github.com/accordproject/template-engine/blob/6723fd624d8bd85a365cf5483c29fbdabd374953/src/TemplateArchiveProcessor.ts#L93). 
+- Configuration parameters to specify how to call the LLM and the API keys to use
+
+#### Skills required/preferred: 
+- TypeScript
+- LLM APIs
+
+#### Possible Mentors: 
+Dan Selman
+
+#### Expected size of project:
+90hrs / 8 weeks
+
+#### Category
+Core development
+
+#### Expected difficulty: 
+Medium
