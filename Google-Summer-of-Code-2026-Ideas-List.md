@@ -38,7 +38,7 @@ A tool that allow users to:
 Web development, TypeScript, d3, React Flow, Blockly, or similar graphical frameworks
 
 #### Possible Mentors: 
-Matt Roberts, Dan Selman
+Matt Roberts, Priyanshu Singh
 
 #### Expected size of project:
 175hrs / 12 weeks
