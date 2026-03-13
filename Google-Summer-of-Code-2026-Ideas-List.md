@@ -120,7 +120,7 @@ This is a good project if you want to try your hand in secure-first code with in
 Backend development: Rust, Typescript
 
 #### Mentors:
-Ertugrul Karademir
+Ertugrul Karademir, Jamie Shorten
 
 #### Size:
 175hrs / 12 weeks
