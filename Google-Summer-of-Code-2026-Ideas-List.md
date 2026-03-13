@@ -145,7 +145,7 @@ We have tools that allow users to generate code from their Concerto models, supp
 - GitHub actions
 
 #### Possible Mentors: 
-Ertugrul Karademir
+Ertugrul Karademir, Diana Lease
 
 #### Expected size of project:
 90hrs / 8 weeks
@@ -169,7 +169,7 @@ Implement a generic / general purpose template logic executor using an LLM for r
 - LLM APIs
 
 #### Possible Mentors: 
-Dan Selman
+Dan Selman, Diana Lease
 
 #### Expected size of project:
 90hrs / 8 weeks
