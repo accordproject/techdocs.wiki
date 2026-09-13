@@ -114,7 +114,7 @@ This phase can start immediately and does not claim Concerto 5 compatibility.
 
 The two workstreams below can run in parallel.
 
-1. **Codegen:** publish a release whose peer dependencies admit Core, Util, and Vocabulary 5.x. Validate every public visitor/format and the private paths currently used by `concerto-playground`. Use a minor release only if one artifact is proven to support both 4.2 and 5; otherwise use a new major.
+1. **Codegen:** publish a release whose peer dependencies admit Core, Util, and Vocabulary 5.x. The implementation already builds against Concerto 5: an isolated Node 24 run passed 676 tests with one fixture mismatch, then 677 after correcting three expected regex strings for Concerto 5's escaping fix. Prefer dual peer ranges such as `^4.2.0 || ^5.0.0`, move the development/test baseline to 5.0 (or matrix-test both), update the CTO dev dependency, lockfile, fixtures, and npm engine floor, then run every format verifier. Codegen is independently versioned, so use its next normal release; reserve a new major for intentionally dropping Concerto 4 support.
 2. **Markdown:** publish all eight workspaces together with Concerto 5-compatible peer/runtime ranges and regenerated artifacts. Prefer an additive dual range (`^4.1.x || ^5.0.0`) if the test matrix proves both lines; otherwise publish a new major that requires 5.
 
 Exit gate: clean npm resolution with no forced peer overrides for both the Codegen and Markdown packages against Concerto 5.
@@ -224,7 +224,7 @@ Every phase must use each repository's checked-in CI commands and lockfile, not 
 | Area | Minimum gate |
 |---|---|
 | Concerto | Node 22/24 on Windows, macOS, and Linux; build, unit tests, coverage, browser Playwright, ESM smoke test, and conformance suite |
-| Codegen | Full format/visitor tests against the selected Concerto peer line, package tarball test, and downstream CLI/Models/browser smoke tests |
+| Codegen | Node 22/24 on three operating systems; 677-test suite and coverage; all 16 Docker format verifiers; package tarball test; downstream CLI/Models/browser smoke tests |
 | Markdown | Node 22 three-OS build and Jest coverage; rebuild UMD packages; Playwright Chromium conversion/render tests |
 | Cicero | Unit/integration suite, archive fixtures, TypeScript runtime templates, and selected-workspace publish dry run |
 | Template Engine | Node 22 three-OS build/test/coverage plus UMD build and Playwright Chromium |
@@ -238,6 +238,7 @@ Every phase must use each repository's checked-in CI commands and lockfile, not 
 
 - Concerto has no unreleased runtime change after `5.0.0`; the post-tag commit only synchronized package versions.
 - Metamodel has no unreleased schema/API change after `3.17.0`.
+- Codegen's only post-`6.2.0` source change makes generated C# `ExtensionData` nullable; it is unrelated to Concerto 5 readiness.
 - Markdown's only post-`1.0.1` change repairs permissions for the version-sync pull request.
 - Template Archive has no unreleased code after Cicero `2.1.1`; its checked-in `1.0.0` workspace versions are release placeholders.
 - Template Engine `main`, tag `v4.2.1`, and npm `4.2.1` point to the same code despite the stale source version.
